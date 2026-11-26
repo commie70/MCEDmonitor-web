@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-23T02:43:29.441Z",
-  "window_since": "2026-10-23",
+  "generated_at": "2026-11-26T04:08:31.680Z",
+  "window_since": "2026-10-26",
   "watches": 20,
   "categories": [
     {
@@ -12,12 +12,12 @@
     {
       "key": "academic",
       "label": "学术动态",
-      "count": 1
+      "count": 0
     },
     {
       "key": "research",
       "label": "新研究",
-      "count": 1
+      "count": 0
     },
     {
       "key": "market",
@@ -1363,6 +1363,29 @@
       "content_status": "not_fetched"
     },
     {
+      "id": "evd_a883d72a1031e6ba99670da4",
+      "legacy_ids": [],
+      "event_id": "evt_3cd352d1-0ece-4569-9209-750fc947685a",
+      "company": "GRAIL",
+      "product": "Galleri",
+      "category": "academic",
+      "event_type": "conference_disclosure",
+      "channel": "official:grail",
+      "title": "GRAIL to Present at the Piper Sandler 38th Annual Healthcare Conference",
+      "source": "GRAIL",
+      "editorial_owner": "GRAIL",
+      "source_type": "official",
+      "date": "2026-12-01",
+      "occurred_at": "2026-12-01T00:00:00.000Z",
+      "published_at": "2026-11-24T00:00:00.000Z",
+      "discovered_at": "2026-11-26T04:08:31.680Z",
+      "url": "https://grail.com/press-releases/grail-to-present-at-the-piper-sandler-38th-annual-healthcare-conference/",
+      "note": "",
+      "snippet": "",
+      "content": "GRAIL to Present at the Piper Sandler 38th Annual Healthcare Conference - GRAIL Skip to content Investor Relations Careers Galleri.com Search for: Search Search Galleri Test The Galleri Test The Science Multi-Cancer Early Detection Precision Oncology The Stories Clinical Expertise Clinical Studies Clinical Evidence News + Media News Center Media Resources Subscribe to Newsletter About Our Story Leadership Team Partnering Overview Biopharma Partnerships Grants External Sponsored Research Working at GRAIL Get in Touch Investor Relations Careers Galleri.com Galleri Test The Galleri Test The Science Multi-Cancer Early Detection Precision Oncology The Stories Clinical Expertise Clinical Studies Clinical Evidence News + Media News Center Media Resources Subscribe to Newsletter About Our Story Leadership Team Partnering Overview Biopharma Partnerships Grants External Sponsored Research Working at GRAIL Get in Touch Investor Relations Careers Galleri.com GRAIL to Present at the Piper Sandler 38th Annual Healthcare Conference By Meredith Hemler / November 24, 2026 GRAIL to Present at the Piper Sandler 38th Annual Healthcare Conference November 24, 2026 SUNNYVALE, Calif., Nov. 24, 2026 — GRAIL, Inc. (Nasdaq: GRAL), a healthcare company whose mission is to detect cancer early when it can be cured, today announced that company management will present at the Piper Sandler 38th Annual Healthcare Conference in New York on Tuesday, Dec. 1 at 11:30 a.m. ET. A live and replay webcast may be accessed in the investor relations section of GRAIL’s website at investors.grail.com . The webcast will be archived and available for reply for at least 30 days after the event. About GRAIL GRAIL is a healthcare company whose mission is to detect cancer early, when it can be cured. GRAIL is focused on alleviating the global burden of cancer by using the power of next-generation sequencing, population-scale clinical studies, and state-of-the-art machine learning, software, and automation to detect and identify multiple deadly cancer types in earlier stages. GRAIL’s targeted methylation-based platform can support the continuum of care for screening and precision oncology, including multi-cancer early detection in symptomatic patients, risk stratification, minimal residual disease detection, biomarker subtyping, treatment and recurrence monitoring. GRAIL is headquartered in Sunnyvale, Calif. with locations in Washington, D.C., North Carolina, and the United Kingdom. For more information, visit grail.com . Corporate Communications Kristen Davis Trish Rowland [email&#160;protected] Investor Relations Alex Dobbin Alexis Tosti [email&#160;protected] Share Next Press Release &rarr; Privacy Notices Terms of Service ADA Accessibility Statement California Notice at Collection Quality and Regulatory UK Modern Slavery Statement Your California Privacy Choices Cookie Notice and Choices Non-Solicitation Statement Purchase Terms Social Media Community Guidelines Subscribe to Our Newsletter 833-694-2553 Get in Touch © 2026 GRAIL, Inc. All rights reserved. Galleri is a registered trademark of GRAIL, Inc. The information on this site is intended for audiences in the United States only. TOP",
+      "content_status": "fetched"
+    },
+    {
       "id": "evd_f6c5e4698a5c43c2e4ea7c86",
       "legacy_ids": [],
       "event_id": "evt_7300b1c3-2f60-48b6-8c18-f6e44f41803f",
@@ -2175,10 +2198,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -2321,10 +2344,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -3549,10 +3572,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -5618,7 +5641,7 @@
       "review_status": "not_required",
       "occurred_at": null,
       "published_at": "2026-12-01T00:00:00.000Z",
-      "discovered_at": "2026-11-23T02:43:29.441Z",
+      "discovered_at": "2026-11-26T04:08:31.680Z",
       "heat": 60,
       "score": 60,
       "badges": [
@@ -5778,10 +5801,10 @@
       "first_seen": "2026-10-27",
       "last_seen": "2026-10-27",
       "spark": [
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -6647,6 +6670,114 @@
       "stale_month": null
     },
     {
+      "id": "evt_3cd352d1-0ece-4569-9209-750fc947685a",
+      "legacy_ids": [],
+      "company": "GRAIL",
+      "product": "Galleri",
+      "title": "GRAIL to Present at the Piper Sandler 38th Annual Healthcare Conference",
+      "event_type": "conference_disclosure",
+      "publication_state": "first",
+      "level": "L3",
+      "evidence_confidence": "high",
+      "score_breakdown": {
+        "relevance": 30,
+        "impact": 15,
+        "actionability": 10,
+        "total": 55,
+        "level": "L3",
+        "rationales": {
+          "relevance": "该事件直接涉及受监测产品 Galleri 及其母公司 GRAIL，属于癌症筛查领域的核心竞争情报。",
+          "impact": "这是一次常规的投资者关系活动（会议演讲预告），旨在维持市场关注度，未包含新的临床数据、监管批准或重大商业合作等实质性变化。",
+          "actionability": "需要持续跟踪该会议的后续报道或回放内容，以确认管理层是否透露了关于 Galleri 商业化进展、新适应症或财务指引的任何增量信息。"
+        }
+      },
+      "review_status": "not_required",
+      "occurred_at": "2026-12-01T00:00:00.000Z",
+      "published_at": "2026-11-24T00:00:00.000Z",
+      "discovered_at": "2026-11-26T04:08:31.680Z",
+      "heat": 55,
+      "score": 55,
+      "badges": [
+        "新"
+      ],
+      "sources_count": 1,
+      "evidence_summary": [
+        {
+          "id": "evd_a883d72a1031e6ba99670da4",
+          "editorial_owner": "GRAIL",
+          "source_id": "official:grail",
+          "tier": "authoritative",
+          "url": "https://grail.com/press-releases/grail-to-present-at-the-piper-sandler-38th-annual-healthcare-conference/"
+        }
+      ],
+      "categories": [
+        "academic"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "spark": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "items": [
+        {
+          "id": "evd_a883d72a1031e6ba99670da4",
+          "legacy_ids": [],
+          "event_id": "evt_3cd352d1-0ece-4569-9209-750fc947685a",
+          "company": "GRAIL",
+          "product": "Galleri",
+          "category": "academic",
+          "event_type": "conference_disclosure",
+          "channel": "official:grail",
+          "title": "GRAIL to Present at the Piper Sandler 38th Annual Healthcare Conference",
+          "source": "GRAIL",
+          "editorial_owner": "GRAIL",
+          "source_type": "official",
+          "date": "2026-12-01",
+          "occurred_at": "2026-12-01T00:00:00.000Z",
+          "published_at": "2026-11-24T00:00:00.000Z",
+          "discovered_at": "2026-11-26T04:08:31.680Z",
+          "url": "https://grail.com/press-releases/grail-to-present-at-the-piper-sandler-38th-annual-healthcare-conference/",
+          "note": "",
+          "snippet": "",
+          "content": "GRAIL to Present at the Piper Sandler 38th Annual Healthcare Conference - GRAIL Skip to content Investor Relations Careers Galleri.com Search for: Search Search Galleri Test The Galleri Test The Science Multi-Cancer Early Detection Precision Oncology The Stories Clinical Expertise Clinical Studies Clinical Evidence News + Media News Center Media Resources Subscribe to Newsletter About Our Story Leadership Team Partnering Overview Biopharma Partnerships Grants External Sponsored Research Working at GRAIL Get in Touch Investor Relations Careers Galleri.com Galleri Test The Galleri Test The Science Multi-Cancer Early Detection Precision Oncology The Stories Clinical Expertise Clinical Studies Clinical Evidence News + Media News Center Media Resources Subscribe to Newsletter About Our Story Leadership Team Partnering Overview Biopharma Partnerships Grants External Sponsored Research Working at GRAIL Get in Touch Investor Relations Careers Galleri.com GRAIL to Present at the Piper Sandler 38th Annual Healthcare Conference By Meredith Hemler / November 24, 2026 GRAIL to Present at the Piper Sandler 38th Annual Healthcare Conference November 24, 2026 SUNNYVALE, Calif., Nov. 24, 2026 — GRAIL, Inc. (Nasdaq: GRAL), a healthcare company whose mission is to detect cancer early when it can be cured, today announced that company management will present at the Piper Sandler 38th Annual Healthcare Conference in New York on Tuesday, Dec. 1 at 11:30 a.m. ET. A live and replay webcast may be accessed in the investor relations section of GRAIL’s website at investors.grail.com . The webcast will be archived and available for reply for at least 30 days after the event. About GRAIL GRAIL is a healthcare company whose mission is to detect cancer early, when it can be cured. GRAIL is focused on alleviating the global burden of cancer by using the power of next-generation sequencing, population-scale clinical studies, and state-of-the-art machine learning, software, and automation to detect and identify multiple deadly cancer types in earlier stages. GRAIL’s targeted methylation-based platform can support the continuum of care for screening and precision oncology, including multi-cancer early detection in symptomatic patients, risk stratification, minimal residual disease detection, biomarker subtyping, treatment and recurrence monitoring. GRAIL is headquartered in Sunnyvale, Calif. with locations in Washington, D.C., North Carolina, and the United Kingdom. For more information, visit grail.com . Corporate Communications Kristen Davis Trish Rowland [email&#160;protected] Investor Relations Alex Dobbin Alexis Tosti [email&#160;protected] Share Next Press Release &rarr; Privacy Notices Terms of Service ADA Accessibility Statement California Notice at Collection Quality and Regulatory UK Modern Slavery Statement Your California Privacy Choices Cookie Notice and Choices Non-Solicitation Statement Purchase Terms Social Media Community Guidelines Subscribe to Our Newsletter 833-694-2553 Get in Touch © 2026 GRAIL, Inc. All rights reserved. Galleri is a registered trademark of GRAIL, Inc. The information on this site is intended for audiences in the United States only. TOP",
+          "content_status": "fetched"
+        }
+      ],
+      "summary": "GRAIL宣布管理层将于2026年12月1日出席Piper Sandler第38届年度医疗保健会议，投资者可通过其官网观看直播及回放。",
+      "reason": "关注GRAIL在顶级医疗投资会议的披露，获取Galleri多癌种早筛最新进展与战略动向。",
+      "stale_month": null
+    },
+    {
       "id": "evt_7300b1c3-2f60-48b6-8c18-f6e44f41803f",
       "legacy_ids": [
         "pmid:43066897"
@@ -6720,10 +6851,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0
       ],
@@ -6817,10 +6948,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -6916,10 +7047,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -8353,10 +8484,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -8476,10 +8607,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -8584,10 +8715,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -9555,35 +9686,7 @@
       "stale_month": null
     }
   ],
-  "digest": {
-    "markdown": "**癌症早筛竞争情报日报（Gene Solutions）**\n\n**总览**：Gene Solutions 近期在学术会议与技术发表两端同步发力，AI 多组学液体活检布局持续深化，需密切关注。\n\n**要点**：\n1. Gene Solutions 于 2026 年 ESMO 大会举办首个行业卫星研讨会，聚焦 AI 多组学液体活检，六位国际专家探讨多癌种早筛、cfDNA 分析及真实世界证据验证（evd_d10079d64f0f612a16c21189）。\n2. 该研讨会强调大规模真实世界数据验证及亚洲经验全球化路径，直接对标早筛与精准诊疗市场，评级 L1（总分 80），属高优先级竞品动态（evt_f3cd3e27）。\n3. 公司在《Journal of Liquid Biopsy》发表论文，展示混合捕获与全基因组多组学 ctDNA MRD 监测平台（PMID 42830887），代表高灵敏度液体活检技术的实质进展（evd_60f40828b7e08b56aea9a7e6）。\n4. MRD 论文评级 L2（总分 60），目前仅为学术发表阶段，尚未见商业化落地或监管审批，建议持续跟踪其转化进展。\n\n**趋势判断**：Gene Solutions 正通过顶级会议曝光与多组学技术积累双轨推进全球化扩张，其 MCED 证据策略与世和产品定位存在竞争重叠，需评估应对方案。",
-    "model": "kimi-k3",
-    "generated_at": "2026-11-23T04:14:18.067Z",
-    "evidence_refs": [
-      "evt_f3cd3e27-0483-4a22-8515-3908241c5850",
-      "evd_d10079d64f0f612a16c21189",
-      "evd_5a0081f8fc27ffa37fab360f",
-      "evt_344cbdc3-69bc-4f77-a3e8-7cefb6363b72",
-      "evd_60f40828b7e08b56aea9a7e6"
-    ],
-    "analysis": {
-      "provider": "kimi",
-      "model": "kimi-k3",
-      "prompt_version": "digest-zh-v1",
-      "schema_version": "monitor_digest-v1",
-      "generated_at": "2026-11-23T04:14:18.067Z",
-      "result": {
-        "evidence_refs": [
-          "evt_f3cd3e27-0483-4a22-8515-3908241c5850",
-          "evd_d10079d64f0f612a16c21189",
-          "evd_5a0081f8fc27ffa37fab360f",
-          "evt_344cbdc3-69bc-4f77-a3e8-7cefb6363b72",
-          "evd_60f40828b7e08b56aea9a7e6"
-        ],
-        "markdown": "**癌症早筛竞争情报日报（Gene Solutions）**\n\n**总览**：Gene Solutions 近期在学术会议与技术发表两端同步发力，AI 多组学液体活检布局持续深化，需密切关注。\n\n**要点**：\n1. Gene Solutions 于 2026 年 ESMO 大会举办首个行业卫星研讨会，聚焦 AI 多组学液体活检，六位国际专家探讨多癌种早筛、cfDNA 分析及真实世界证据验证（evd_d10079d64f0f612a16c21189）。\n2. 该研讨会强调大规模真实世界数据验证及亚洲经验全球化路径，直接对标早筛与精准诊疗市场，评级 L1（总分 80），属高优先级竞品动态（evt_f3cd3e27）。\n3. 公司在《Journal of Liquid Biopsy》发表论文，展示混合捕获与全基因组多组学 ctDNA MRD 监测平台（PMID 42830887），代表高灵敏度液体活检技术的实质进展（evd_60f40828b7e08b56aea9a7e6）。\n4. MRD 论文评级 L2（总分 60），目前仅为学术发表阶段，尚未见商业化落地或监管审批，建议持续跟踪其转化进展。\n\n**趋势判断**：Gene Solutions 正通过顶级会议曝光与多组学技术积累双轨推进全球化扩张，其 MCED 证据策略与世和产品定位存在竞争重叠，需评估应对方案。"
-      }
-    }
-  },
+  "digest": null,
   "manual_tasks": [
     {
       "company": "GRAIL",
@@ -10520,6 +10623,13 @@
   "errors": [
     {
       "candidate_id": null,
+      "source_id": "official:e6b39be7949fe5ad",
+      "stage": "collection",
+      "error_code": "request_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
       "source_id": "pubmed:e8a18ce4b89ae680",
       "stage": "content",
       "error_code": "url_scheme_not_allowed",
@@ -11210,26 +11320,17 @@
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
     }
   ],
   "views": {
-    "daily_event_ids": [
-      "evt_f3cd3e27-0483-4a22-8515-3908241c5850",
-      "evt_344cbdc3-69bc-4f77-a3e8-7cefb6363b72"
-    ],
+    "daily_event_ids": [],
     "hot_event_ids": [
       "evt_59b0e187-cb4b-4f3d-8b39-190912b5d964",
       "evt_55c8e87c-f562-41f2-9569-cba488622c97",
       "evt_f3cd3e27-0483-4a22-8515-3908241c5850",
       "evt_344cbdc3-69bc-4f77-a3e8-7cefb6363b72",
       "evt_297a1db6-8b86-40d2-8f79-209a382f62f2",
+      "evt_3cd352d1-0ece-4569-9209-750fc947685a",
       "evt_7300b1c3-2f60-48b6-8c18-f6e44f41803f",
       "evt_9089a1b3-1dfd-4403-baa6-e9c5be20b0b9",
       "evt_77d1f683-a15a-4c2a-8664-a87e3d5a8819",
@@ -11275,6 +11376,7 @@
       "evt_2d90e436-f98e-4fef-a5e0-6f6ff21edc0f",
       "evt_eb12b471-8ab2-41ed-8295-2c7f5ae333cd",
       "evt_416300fa-9992-44eb-83a8-cd7ae17c1edc",
+      "evt_3cd352d1-0ece-4569-9209-750fc947685a",
       "evt_7300b1c3-2f60-48b6-8c18-f6e44f41803f",
       "evt_9089a1b3-1dfd-4403-baa6-e9c5be20b0b9",
       "evt_77d1f683-a15a-4c2a-8664-a87e3d5a8819",
@@ -11303,17 +11405,17 @@
     ]
   },
   "metrics": {
-    "collected_hits": 539,
-    "canonical_duplicates": 5,
-    "first": 4,
-    "update": 4,
-    "duplicate": 0,
-    "backfill": 6,
-    "pending": 487,
-    "rejected": 33,
+    "collected_hits": 587,
+    "canonical_duplicates": 4,
+    "first": 1,
+    "update": 0,
+    "duplicate": 1,
+    "backfill": 0,
+    "pending": 569,
+    "rejected": 12,
     "failed": 2,
-    "moa_escalations": 261,
-    "model_calls": 637,
+    "moa_escalations": 168,
+    "model_calls": 371,
     "provider_configuration": {
       "qwen": {
         "provider": "qwen",
@@ -11367,18 +11469,18 @@
     "acceptance_passed": true,
     "acceptance_fixture_sha256": "fa7f0b72dd7c539b774cd8df56c52c639da58a71af2e6002b39d27cc06b88f1e",
     "deferred": 0,
-    "released": 9,
-    "collection_ms": 82464,
-    "enrichment_ms": 595147,
-    "processing_ms": 4758668,
-    "total_ms": 5448626,
+    "released": 1,
+    "collection_ms": 79927,
+    "enrichment_ms": 59216,
+    "processing_ms": 2334453,
+    "total_ms": 2473879,
     "coverage_gaps": 0,
-    "candidate_total": 1077,
-    "event_total": 292,
-    "evidence_total": 520,
+    "candidate_total": 1159,
+    "event_total": 293,
+    "evidence_total": 531,
     "review_backlog": 0,
     "stalled_candidates": 0,
-    "errors": 423,
+    "errors": 529,
     "estimated_model_cost": null,
     "gate_open": true
   },
