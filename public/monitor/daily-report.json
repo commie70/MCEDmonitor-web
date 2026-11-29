@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-26T04:08:31.680Z",
-  "window_since": "2026-10-26",
+  "generated_at": "2026-11-29T03:01:48.064Z",
+  "window_since": "2026-10-29",
   "watches": 20,
   "categories": [
     {
@@ -22,7 +22,7 @@
     {
       "key": "market",
       "label": "市场动态",
-      "count": 0
+      "count": 1
     }
   ],
   "items": [
@@ -1135,6 +1135,29 @@
       "content_status": "fetched"
     },
     {
+      "id": "evd_8fb61738e3b055992556bfac",
+      "legacy_ids": [],
+      "event_id": "evt_e23fb661-fa49-4938-8c24-74d4b12d3eed",
+      "company": "Gene Solutions",
+      "product": "SPOT-MAS",
+      "category": "market",
+      "event_type": "partnership",
+      "channel": "official:gene-solutions",
+      "title": "Gene Solutions Brings Molecular Precision to Nationwide Women’s Cancer Initiative in Viet Nam",
+      "source": "Gene Solutions",
+      "editorial_owner": "Gene Solutions",
+      "source_type": "official",
+      "date": "2026-11-24",
+      "occurred_at": "2026-11-24T00:00:00.000Z",
+      "published_at": null,
+      "discovered_at": "2026-11-29T03:01:48.064Z",
+      "url": "https://www.genesolutions.com/gene-solutions-brings-molecular-precision-to-nationwide-womens-cancer-initiative-in-viet-nam/",
+      "note": "",
+      "snippet": "",
+      "content": "Gene Solutions Brings Molecular Precision to Nationwide Women&#039;s Cancer Initiative in Viet Nam - Advancing Healthcare Through AI-powered Genetic Testing Skip to content OUR SOLUTIONS triSure SPOT-MAS K-TRACK | K-4CARE ​ ABOUT US Our Vision Our Laboratories​ Leadership Team Contact us​ OUR SCIENCE Publications &#038; Abstracts NEWS &#038; INSIGHTS OUR SOLUTIONS triSure SPOT-MAS K-TRACK | K-4CARE ​ ABOUT US Our Vision Our Laboratories​ Leadership Team Contact us​ OUR SCIENCE Publications &#038; Abstracts NEWS &#038; INSIGHTS Gene Solutions Brings Molecular Precision to Nationwide Women&#8217;s Cancer Initiative in Viet Nam November 24, 2026 News Gene Solutions , a global biotechnology company, has joined a nationwide initiative led by FPT Long Châu to expand Vietnamese women&#8217;s access to cancer education, screening, and appropriate care. Kick-off of the “For Vietnamese Women – No More Fear of Cancer” initiative in Ho Chi Minh City, Viet Nam. The initiative, &#8220;For Vietnamese Women – No More Fear of Cancer,&#8221; brings together public health authorities, female artists and public figures, specialized hospitals, HOPE Foundation, Gene Solutions and eight multinational pharmaceutical companies. It aims to establish a connected healthcare pathway spanning cancer awareness, prevention, screening, clinical referral, treatment access, and continued support. As a scientific and testing technology partner, Gene Solutions contributes its molecular testing expertise, high-quality laboratory capabilities, and precision-medicine solutions. The company will also collaborate with participating healthcare organizations to develop medically accurate educational content and support professional screening activities. Founded in Viet Nam, where it maintains a strong operational and clinical research foundation, Gene Solutions has grown into a global biotechnology company advancing precision testing across pregnancy care, cancer detection and precision oncology. Its solutions have supported millions of pregnant women and patients across Asia and beyond. For gynecologic cancer screening, Gene Solutions contributes an accessible epigenetic solution designed to detect cervical and endometrial cancers and support targeted triage from a single cervical sample. By analyzing cancer-associated DNA methylation signals together with Human Papillomavirus (HPV) status, the solution provides additional molecular insight to support earlier detection, risk stratification, and more informed clinical follow-up. This approach reflects Gene Solutions&#8217; broader commitment to delivering the appropriate level of molecular precision for each clinical need. By matching the right technology to the right clinical context, the company is extending molecular precision beyond specialized settings and into everyday healthcare practice, complementing its frontier cell-free DNA, and multi-cancer early detection solutions. &#8220;Gene Solutions was founded with the belief that advanced genomic and molecular technologies should deliver meaningful benefits beyond the laboratory,&#8221; said Mrs. Vo Thi Kieu Chinh , Head of Business Unit OBG &amp; CHC of Gene Solutions Viet Nam. &#8220;Through this initiative, we are combining our scientific and testing capabilities with FPT Long Châu&#8217;s extensive community reach and the clinical expertise of healthcare partners. Together, we hope to help more women move from concern to informed action, supported by reliable information and appropriate medical guidance.&#8221; A health assessment and cancer screening event in Vinh Long Province, Viet Nam, as part of the “For Vietnamese Women – No More Fear of Cancer” initiative. FPT Long Châu contributes its nationwide network of nearly 3,000 pharmacies, more than 240 vaccination centers, over 22,000 healthcare professionals and an extensive digital health ecosystem. Public health authorities and hospitals provide professional guidance and local coordination, while HOPE Foundation mobilizes social resources to support women and underserved communities. As an initial commitment, FPT Long Châu presented estimated 3,000 complimentary health assessment and cancer-screening packages to health authorities in Ho Chi Minh City, Lam Dong Province and Vinh Long Province, Viet Nam. The program is intended to help expand access for women experiencing financial hardship and those living in underserved communities. The coalition will also promote medically accurate information about cancer risk factors, warning signs, HPV prevention, vaccination, and appropriate screening. Women requiring further evaluation will be guided to appropriate medical consultatio n and follow-up care. By combining scientific capability, clinical expertise, healthcare infrastructure, and community engagement, the initiative demonstrates how cross-sector collaboration can expand access to preventive healthcare and clinically meaningful innovation in Viet Nam, with potential relevance for other healthcare systems across Asia. &nbsp; About FPT Long Châu FPT Long Châu is a leading healthcare ecosystem in Viet Nam, operating nearly 3,000 pharmacies and more than 240 vaccination centers, supported by over 22,000 healthcare professionals and a nationwide digital infrastructure. Through partnerships with healthcare authorities, hospitals, pharmaceutical companies and community organizations, Long Châu works to expand access to medicines, vaccination, screening and other essential healthcare services. Facebook Twitter Pinterest Prev Previous Article From Asia to the Global Oncology Stage: Gene Solutions Contributes Multi-Omic Innovation at ESMO Congress 2026 Next Article Gene Solutions’ SPOT-MAS 10 Receives Class C IVD Registration from Singapore’s HSA for Blood-Based Multi-Cancer Screening Next LATEST News Gene Solutions’ SPOT-MAS 10 Receives Class C IVD Registration from Singapore’s HSA for Blood-Based Multi-Cancer Screening SINGAPORE, November 27, 2026 — Gene Solutions announced that Singapore&#8217;s Health Sciences Authority (HSA) has approved the registration application of SPOT-MAS 10 as a Class C in vitro diagnostic (IVD) medical device. Based on the Singapore Medical Device Register records as of 25 November 2026, SPOT-MAS 10 is the first blood-based multi-cancer screening test kit registered as an IVD in Singapore. The Class C registration by Singapore&#8217;s HSA, a WHO-recognized Stringent Regulatory Authority, marks an important regulatory milestone for SPOT-MAS 10 and may support future regulatory and compliance engagement with health authorities in other jurisdictions. “HSA registration is a defining Read More From Asia to the Global Oncology Stage: Gene Solutions Contributes Multi-Omic Innovation at ESMO Congress 2026 MADRID, Nov. 18, 2026 &#8212; Gene Solutions hosted its first Global Industry Satellite Symposium, sharing multi-omic liquid biopsy technologies and the clinical and real-world data generated in Asia with the international oncology community. The achievement reflects the company&#8217;s evolution from an Asia-based genetic testing pioneer to a globally engaged innovator of cell-free DNA technologies span ning cancer screening, precision oncology, and functional applications. &nbsp; &nbsp; ESMO Congress, one of the world&#8217;s leading oncology meetings, brought together more than 40,000 participants from the global cancer community in Madrid in 2026 for the largest congress in ESMO&#8217;s history. The meeting provided a Read More Inside Gene Solutions’ ESMO 2026 Symposium and Scientific Program: Six Perspectives Across the Cancer Care Continuum At ESMO Congress 2026 in Madrid, Gene Solutions hosted its first Industry Satellite Symposium at the main ESMO Congress, bringing clinical validation, real-world experience, and multi-omic innovation generated in Asia into the global oncology conversation. The full-house symposium, “AI-Enabled Multi-omic Liquid Biopsy Across the Cancer Care Continuum: From Technological Inno\n\n…(内容过长,后略)",
+      "content_status": "fetched"
+    },
+    {
       "id": "evd_00cbd8c94f9b117dbd09ad6e",
       "legacy_ids": [],
       "event_id": "evt_297a1db6-8b86-40d2-8f79-209a382f62f2",
@@ -2195,10 +2218,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -2341,10 +2364,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -3569,10 +3592,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -5641,7 +5664,7 @@
       "review_status": "not_required",
       "occurred_at": null,
       "published_at": "2026-12-01T00:00:00.000Z",
-      "discovered_at": "2026-11-26T04:08:31.680Z",
+      "discovered_at": "2026-11-29T03:01:48.064Z",
       "heat": 60,
       "score": 60,
       "badges": [
@@ -5755,6 +5778,114 @@
       "stale_month": null
     },
     {
+      "id": "evt_e23fb661-fa49-4938-8c24-74d4b12d3eed",
+      "legacy_ids": [],
+      "company": "Gene Solutions",
+      "product": "SPOT-MAS",
+      "title": "Gene Solutions Brings Molecular Precision to Nationwide Women’s Cancer Initiative in Viet Nam",
+      "event_type": "partnership",
+      "publication_state": "first",
+      "level": "L2",
+      "evidence_confidence": "high",
+      "score_breakdown": {
+        "relevance": 20,
+        "impact": 30,
+        "actionability": 10,
+        "total": 60,
+        "level": "L2",
+        "rationales": {
+          "relevance": "Gene Solutions' women's cancer screening initiative (cervical/endometrial epigenetic screening) is directly related to cancer screening, though not MCED itself.",
+          "impact": "A nationwide screening-access partnership in Vietnam with ~3,000-pharmacy channel is a substantive commercial/market-access development worth a competitor profile update; page also references SPOT-MAS but this item itself is the partnership.",
+          "actionability": "Worth ongoing tracking of Gene Solutions' screening access expansion in Southeast Asia; no immediate competitive threat requiring immediate response."
+        }
+      },
+      "review_status": "not_required",
+      "occurred_at": "2026-11-24T00:00:00.000Z",
+      "published_at": null,
+      "discovered_at": "2026-11-29T03:01:48.064Z",
+      "heat": 60,
+      "score": 60,
+      "badges": [
+        "新"
+      ],
+      "sources_count": 1,
+      "evidence_summary": [
+        {
+          "id": "evd_8fb61738e3b055992556bfac",
+          "editorial_owner": "Gene Solutions",
+          "source_id": "official:gene-solutions",
+          "tier": "authoritative",
+          "url": "https://www.genesolutions.com/gene-solutions-brings-molecular-precision-to-nationwide-womens-cancer-initiative-in-viet-nam/"
+        }
+      ],
+      "categories": [
+        "market"
+      ],
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-11-24",
+      "spark": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "items": [
+        {
+          "id": "evd_8fb61738e3b055992556bfac",
+          "legacy_ids": [],
+          "event_id": "evt_e23fb661-fa49-4938-8c24-74d4b12d3eed",
+          "company": "Gene Solutions",
+          "product": "SPOT-MAS",
+          "category": "market",
+          "event_type": "partnership",
+          "channel": "official:gene-solutions",
+          "title": "Gene Solutions Brings Molecular Precision to Nationwide Women’s Cancer Initiative in Viet Nam",
+          "source": "Gene Solutions",
+          "editorial_owner": "Gene Solutions",
+          "source_type": "official",
+          "date": "2026-11-24",
+          "occurred_at": "2026-11-24T00:00:00.000Z",
+          "published_at": null,
+          "discovered_at": "2026-11-29T03:01:48.064Z",
+          "url": "https://www.genesolutions.com/gene-solutions-brings-molecular-precision-to-nationwide-womens-cancer-initiative-in-viet-nam/",
+          "note": "",
+          "snippet": "",
+          "content": "Gene Solutions Brings Molecular Precision to Nationwide Women&#039;s Cancer Initiative in Viet Nam - Advancing Healthcare Through AI-powered Genetic Testing Skip to content OUR SOLUTIONS triSure SPOT-MAS K-TRACK | K-4CARE ​ ABOUT US Our Vision Our Laboratories​ Leadership Team Contact us​ OUR SCIENCE Publications &#038; Abstracts NEWS &#038; INSIGHTS OUR SOLUTIONS triSure SPOT-MAS K-TRACK | K-4CARE ​ ABOUT US Our Vision Our Laboratories​ Leadership Team Contact us​ OUR SCIENCE Publications &#038; Abstracts NEWS &#038; INSIGHTS Gene Solutions Brings Molecular Precision to Nationwide Women&#8217;s Cancer Initiative in Viet Nam November 24, 2026 News Gene Solutions , a global biotechnology company, has joined a nationwide initiative led by FPT Long Châu to expand Vietnamese women&#8217;s access to cancer education, screening, and appropriate care. Kick-off of the “For Vietnamese Women – No More Fear of Cancer” initiative in Ho Chi Minh City, Viet Nam. The initiative, &#8220;For Vietnamese Women – No More Fear of Cancer,&#8221; brings together public health authorities, female artists and public figures, specialized hospitals, HOPE Foundation, Gene Solutions and eight multinational pharmaceutical companies. It aims to establish a connected healthcare pathway spanning cancer awareness, prevention, screening, clinical referral, treatment access, and continued support. As a scientific and testing technology partner, Gene Solutions contributes its molecular testing expertise, high-quality laboratory capabilities, and precision-medicine solutions. The company will also collaborate with participating healthcare organizations to develop medically accurate educational content and support professional screening activities. Founded in Viet Nam, where it maintains a strong operational and clinical research foundation, Gene Solutions has grown into a global biotechnology company advancing precision testing across pregnancy care, cancer detection and precision oncology. Its solutions have supported millions of pregnant women and patients across Asia and beyond. For gynecologic cancer screening, Gene Solutions contributes an accessible epigenetic solution designed to detect cervical and endometrial cancers and support targeted triage from a single cervical sample. By analyzing cancer-associated DNA methylation signals together with Human Papillomavirus (HPV) status, the solution provides additional molecular insight to support earlier detection, risk stratification, and more informed clinical follow-up. This approach reflects Gene Solutions&#8217; broader commitment to delivering the appropriate level of molecular precision for each clinical need. By matching the right technology to the right clinical context, the company is extending molecular precision beyond specialized settings and into everyday healthcare practice, complementing its frontier cell-free DNA, and multi-cancer early detection solutions. &#8220;Gene Solutions was founded with the belief that advanced genomic and molecular technologies should deliver meaningful benefits beyond the laboratory,&#8221; said Mrs. Vo Thi Kieu Chinh , Head of Business Unit OBG &amp; CHC of Gene Solutions Viet Nam. &#8220;Through this initiative, we are combining our scientific and testing capabilities with FPT Long Châu&#8217;s extensive community reach and the clinical expertise of healthcare partners. Together, we hope to help more women move from concern to informed action, supported by reliable information and appropriate medical guidance.&#8221; A health assessment and cancer screening event in Vinh Long Province, Viet Nam, as part of the “For Vietnamese Women – No More Fear of Cancer” initiative. FPT Long Châu contributes its nationwide network of nearly 3,000 pharmacies, more than 240 vaccination centers, over 22,000 healthcare professionals and an extensive digital health ecosystem. Public health authorities and hospitals provide professional guidance and local coordination, while HOPE Foundation mobilizes social resources to support women and underserved communities. As an initial commitment, FPT Long Châu presented estimated 3,000 complimentary health assessment and cancer-screening packages to health authorities in Ho Chi Minh City, Lam Dong Province and Vinh Long Province, Viet Nam. The program is intended to help expand access for women experiencing financial hardship and those living in underserved communities. The coalition will also promote medically accurate information about cancer risk factors, warning signs, HPV prevention, vaccination, and appropriate screening. Women requiring further evaluation will be guided to appropriate medical consultatio n and follow-up care. By combining scientific capability, clinical expertise, healthcare infrastructure, and community engagement, the initiative demonstrates how cross-sector collaboration can expand access to preventive healthcare and clinically meaningful innovation in Viet Nam, with potential relevance for other healthcare systems across Asia. &nbsp; About FPT Long Châu FPT Long Châu is a leading healthcare ecosystem in Viet Nam, operating nearly 3,000 pharmacies and more than 240 vaccination centers, supported by over 22,000 healthcare professionals and a nationwide digital infrastructure. Through partnerships with healthcare authorities, hospitals, pharmaceutical companies and community organizations, Long Châu works to expand access to medicines, vaccination, screening and other essential healthcare services. Facebook Twitter Pinterest Prev Previous Article From Asia to the Global Oncology Stage: Gene Solutions Contributes Multi-Omic Innovation at ESMO Congress 2026 Next Article Gene Solutions’ SPOT-MAS 10 Receives Class C IVD Registration from Singapore’s HSA for Blood-Based Multi-Cancer Screening Next LATEST News Gene Solutions’ SPOT-MAS 10 Receives Class C IVD Registration from Singapore’s HSA for Blood-Based Multi-Cancer Screening SINGAPORE, November 27, 2026 — Gene Solutions announced that Singapore&#8217;s Health Sciences Authority (HSA) has approved the registration application of SPOT-MAS 10 as a Class C in vitro diagnostic (IVD) medical device. Based on the Singapore Medical Device Register records as of 25 November 2026, SPOT-MAS 10 is the first blood-based multi-cancer screening test kit registered as an IVD in Singapore. The Class C registration by Singapore&#8217;s HSA, a WHO-recognized Stringent Regulatory Authority, marks an important regulatory milestone for SPOT-MAS 10 and may support future regulatory and compliance engagement with health authorities in other jurisdictions. “HSA registration is a defining Read More From Asia to the Global Oncology Stage: Gene Solutions Contributes Multi-Omic Innovation at ESMO Congress 2026 MADRID, Nov. 18, 2026 &#8212; Gene Solutions hosted its first Global Industry Satellite Symposium, sharing multi-omic liquid biopsy technologies and the clinical and real-world data generated in Asia with the international oncology community. The achievement reflects the company&#8217;s evolution from an Asia-based genetic testing pioneer to a globally engaged innovator of cell-free DNA technologies span ning cancer screening, precision oncology, and functional applications. &nbsp; &nbsp; ESMO Congress, one of the world&#8217;s leading oncology meetings, brought together more than 40,000 participants from the global cancer community in Madrid in 2026 for the largest congress in ESMO&#8217;s history. The meeting provided a Read More Inside Gene Solutions’ ESMO 2026 Symposium and Scientific Program: Six Perspectives Across the Cancer Care Continuum At ESMO Congress 2026 in Madrid, Gene Solutions hosted its first Industry Satellite Symposium at the main ESMO Congress, bringing clinical validation, real-world experience, and multi-omic innovation generated in Asia into the global oncology conversation. The full-house symposium, “AI-Enabled Multi-omic Liquid Biopsy Across the Cancer Care Continuum: From Technological Inno\n\n…(内容过长,后略)",
+          "content_status": "fetched"
+        }
+      ],
+      "summary": "Gene Solutions加入越南FPT Long Châu主导的女性癌症筛查倡议，提供基于DNA甲基化与HPV状态的表观遗传检测方案，用于宫颈癌和子宫内膜癌早期发现。",
+      "reason": "关注其将分子精准检测技术应用于大规模社区筛查场景，拓展了妇科癌症早筛的市场渗透路径。",
+      "stale_month": null
+    },
+    {
       "id": "evt_297a1db6-8b86-40d2-8f79-209a382f62f2",
       "legacy_ids": [],
       "company": "BGI Genomics",
@@ -5801,7 +5932,7 @@
       "first_seen": "2026-10-27",
       "last_seen": "2026-10-27",
       "spark": [
-        1,
+        0,
         0,
         0,
         0,
@@ -6848,10 +6979,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -6945,10 +7076,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7044,10 +7175,10 @@
       "first_seen": "2026-10-30",
       "last_seen": "2026-10-30",
       "spark": [
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -8481,10 +8612,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -8604,10 +8735,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -8712,10 +8843,10 @@
       "spark": [
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -9686,7 +9817,27 @@
       "stale_month": null
     }
   ],
-  "digest": null,
+  "digest": {
+    "markdown": "**癌症早筛竞争情报日报（2026-11-24）**\n\n**总览：** 本日监测到1条已核验事件，来自越南Gene Solutions，涉及妇科癌症早筛领域的渠道合作，评级L2，暂无MCED直接竞争动态。\n\n**要点：**\n1. Gene Solutions宣布加入由越南FPT Long Châu主导的女性癌症筛查全国性倡议，拓展其在东南亚的早筛市场布局（证据：evd_8fb61738e3b055992556bfac）。\n2. 该合作中Gene Solutions提供基于DNA甲基化与HPV状态的表观遗传检测方案，用于宫颈癌和子宫内膜癌的早期发现（证据：evd_8fb61738e3b055992556bfac）。\n3. 合作依托FPT Long Châu约3,000家药房的渠道网络，属于全国性筛查可及性合作，构成实质性的商业与市场准入进展（证据：evd_8fb61738e3b055992556bfac）。\n4. 该事件与癌症筛查直接相关，但不涉及MCED（多癌种早筛）本身；其关联产品SPOT-MAS在相关页面中被提及，但本次事件核心是渠道合作而非产品动态（证据：evd_8fb61738e3b055992556bfac）。\n5. 综合评分60分（相关性20、影响力30、可行动性10），评级L2：值得更新竞对档案并持续跟踪，无需立即应对（证据：evd_8fb61738e3b055992556bfac）。\n\n**趋势判断：** 分子精准检测技术正加速向大规模社区筛查场景渗透，渠道合作成为东南亚妇科癌症早筛市场扩张的主要路径，建议持续跟踪Gene Solutions在该区域的可及性布局。",
+    "model": "kimi-k3",
+    "generated_at": "2026-11-29T03:35:04.776Z",
+    "evidence_refs": [
+      "evd_8fb61738e3b055992556bfac"
+    ],
+    "analysis": {
+      "provider": "kimi",
+      "model": "kimi-k3",
+      "prompt_version": "digest-zh-v1",
+      "schema_version": "monitor_digest-v1",
+      "generated_at": "2026-11-29T03:35:04.776Z",
+      "result": {
+        "evidence_refs": [
+          "evd_8fb61738e3b055992556bfac"
+        ],
+        "markdown": "**癌症早筛竞争情报日报（2026-11-24）**\n\n**总览：** 本日监测到1条已核验事件，来自越南Gene Solutions，涉及妇科癌症早筛领域的渠道合作，评级L2，暂无MCED直接竞争动态。\n\n**要点：**\n1. Gene Solutions宣布加入由越南FPT Long Châu主导的女性癌症筛查全国性倡议，拓展其在东南亚的早筛市场布局（证据：evd_8fb61738e3b055992556bfac）。\n2. 该合作中Gene Solutions提供基于DNA甲基化与HPV状态的表观遗传检测方案，用于宫颈癌和子宫内膜癌的早期发现（证据：evd_8fb61738e3b055992556bfac）。\n3. 合作依托FPT Long Châu约3,000家药房的渠道网络，属于全国性筛查可及性合作，构成实质性的商业与市场准入进展（证据：evd_8fb61738e3b055992556bfac）。\n4. 该事件与癌症筛查直接相关，但不涉及MCED（多癌种早筛）本身；其关联产品SPOT-MAS在相关页面中被提及，但本次事件核心是渠道合作而非产品动态（证据：evd_8fb61738e3b055992556bfac）。\n5. 综合评分60分（相关性20、影响力30、可行动性10），评级L2：值得更新竞对档案并持续跟踪，无需立即应对（证据：evd_8fb61738e3b055992556bfac）。\n\n**趋势判断：** 分子精准检测技术正加速向大规模社区筛查场景渗透，渠道合作成为东南亚妇科癌症早筛市场扩张的主要路径，建议持续跟踪Gene Solutions在该区域的可及性布局。"
+      }
+    }
+  },
   "manual_tasks": [
     {
       "company": "GRAIL",
@@ -10623,6 +10774,13 @@
   "errors": [
     {
       "candidate_id": null,
+      "source_id": "official:mirxes",
+      "stage": "collection",
+      "error_code": "request_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
       "source_id": "official:e6b39be7949fe5ad",
       "stage": "collection",
       "error_code": "request_failed",
@@ -11313,23 +11471,18 @@
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
     }
   ],
   "views": {
-    "daily_event_ids": [],
+    "daily_event_ids": [
+      "evt_e23fb661-fa49-4938-8c24-74d4b12d3eed"
+    ],
     "hot_event_ids": [
       "evt_59b0e187-cb4b-4f3d-8b39-190912b5d964",
       "evt_55c8e87c-f562-41f2-9569-cba488622c97",
       "evt_f3cd3e27-0483-4a22-8515-3908241c5850",
       "evt_344cbdc3-69bc-4f77-a3e8-7cefb6363b72",
-      "evt_297a1db6-8b86-40d2-8f79-209a382f62f2",
+      "evt_e23fb661-fa49-4938-8c24-74d4b12d3eed",
       "evt_3cd352d1-0ece-4569-9209-750fc947685a",
       "evt_7300b1c3-2f60-48b6-8c18-f6e44f41803f",
       "evt_9089a1b3-1dfd-4403-baa6-e9c5be20b0b9",
@@ -11368,6 +11521,7 @@
       "evt_a95519a6-6dae-4a1c-91c1-993aa2ed946a",
       "evt_56afc5da-396e-4dc1-b767-d9dbe514f29a",
       "evt_344cbdc3-69bc-4f77-a3e8-7cefb6363b72",
+      "evt_e23fb661-fa49-4938-8c24-74d4b12d3eed",
       "evt_297a1db6-8b86-40d2-8f79-209a382f62f2",
       "evt_36710b28-317b-4e7b-96b2-c1004378dda1",
       "evt_0aae4f6c-53d3-46a3-b435-708211c90617",
@@ -11405,17 +11559,17 @@
     ]
   },
   "metrics": {
-    "collected_hits": 587,
-    "canonical_duplicates": 4,
+    "collected_hits": 544,
+    "canonical_duplicates": 5,
     "first": 1,
     "update": 0,
     "duplicate": 1,
     "backfill": 0,
-    "pending": 569,
-    "rejected": 12,
-    "failed": 2,
-    "moa_escalations": 168,
-    "model_calls": 371,
+    "pending": 530,
+    "rejected": 7,
+    "failed": 3,
+    "moa_escalations": 131,
+    "model_calls": 301,
     "provider_configuration": {
       "qwen": {
         "provider": "qwen",
@@ -11470,17 +11624,17 @@
     "acceptance_fixture_sha256": "fa7f0b72dd7c539b774cd8df56c52c639da58a71af2e6002b39d27cc06b88f1e",
     "deferred": 0,
     "released": 1,
-    "collection_ms": 79927,
-    "enrichment_ms": 59216,
-    "processing_ms": 2334453,
-    "total_ms": 2473879,
+    "collection_ms": 59812,
+    "enrichment_ms": 142982,
+    "processing_ms": 1784257,
+    "total_ms": 1996712,
     "coverage_gaps": 0,
-    "candidate_total": 1159,
-    "event_total": 293,
-    "evidence_total": 531,
+    "candidate_total": 1197,
+    "event_total": 294,
+    "evidence_total": 535,
     "review_backlog": 0,
-    "stalled_candidates": 0,
-    "errors": 529,
+    "stalled_candidates": 398,
+    "errors": 501,
     "estimated_model_cost": null,
     "gate_open": true
   },
