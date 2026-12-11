@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T07:40:08.883Z",
-  "window_since": "2026-11-07",
+  "generated_at": "2026-12-11T11:33:24.352Z",
+  "window_since": "2026-11-10",
   "watches": 20,
   "categories": [
     {
@@ -2275,10 +2275,10 @@
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-11",
       "spark": [
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -3755,10 +3755,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -5888,10 +5888,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -6012,10 +6012,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7046,10 +7046,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7152,10 +7152,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7252,10 +7252,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7352,7 +7352,7 @@
       "spark": [
         0,
         0,
-        1,
+        0,
         0,
         0,
         0,
@@ -8991,10 +8991,10 @@
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-11",
       "spark": [
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -11145,13 +11145,6 @@
   "errors": [
     {
       "candidate_id": null,
-      "source_id": "official:e5928ce7919ee59f",
-      "stage": "collection",
-      "error_code": "request_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
       "source_id": "official:e6b39be7949fe5ad",
       "stage": "coverage",
       "error_code": "request_failed",
@@ -11162,118 +11155,6 @@
       "source_id": "official:e6b39be7949fe5ad",
       "stage": "collection",
       "error_code": "request_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "pubmed:grail",
-      "stage": "content",
-      "error_code": "request_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "pubmed:grail",
-      "stage": "content",
-      "error_code": "request_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "pubmed:grail",
-      "stage": "content",
-      "error_code": "request_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "pubmed:grail",
-      "stage": "content",
-      "error_code": "request_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "pubmed:geneoscopy",
-      "stage": "content",
-      "error_code": "request_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_514ef6e078a8",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
@@ -11842,6 +11723,125 @@
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:m.36kr.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:guancha.cn",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:hk.usmartglobal.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:news.qq.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:finance.ifeng.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:bydrug.pharmcube.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:health.baidu.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:news.ifeng.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:finance.ifeng.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_514ef6e078a8",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
     }
   ],
   "views": {
@@ -11928,17 +11928,17 @@
     ]
   },
   "metrics": {
-    "collected_hits": 258,
-    "canonical_duplicates": 0,
-    "first": 1,
+    "collected_hits": 289,
+    "canonical_duplicates": 1,
+    "first": 0,
     "update": 0,
     "duplicate": 0,
     "backfill": 0,
-    "pending": 249,
-    "rejected": 4,
-    "failed": 0,
-    "moa_escalations": 138,
-    "model_calls": 313,
+    "pending": 287,
+    "rejected": 0,
+    "failed": 39,
+    "moa_escalations": 0,
+    "model_calls": 0,
     "provider_configuration": {
       "qwen": {
         "provider": "qwen",
@@ -11993,17 +11993,17 @@
     "acceptance_fixture_sha256": "fa7f0b72dd7c539b774cd8df56c52c639da58a71af2e6002b39d27cc06b88f1e",
     "deferred": 0,
     "released": 0,
-    "collection_ms": 66536,
-    "enrichment_ms": 55534,
-    "processing_ms": 1793944,
-    "total_ms": 1916298,
+    "collection_ms": 68104,
+    "enrichment_ms": 58889,
+    "processing_ms": 19786,
+    "total_ms": 146988,
     "coverage_gaps": 1,
-    "candidate_total": 1319,
+    "candidate_total": 1373,
     "event_total": 298,
     "evidence_total": 546,
     "review_backlog": 0,
-    "stalled_candidates": 464,
-    "errors": 218,
+    "stalled_candidates": 554,
+    "errors": 291,
     "estimated_model_cost": null,
     "gate_open": true
   },
