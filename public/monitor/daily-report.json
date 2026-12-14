@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T11:33:24.352Z",
-  "window_since": "2026-11-10",
+  "generated_at": "2026-12-14T09:58:47.794Z",
+  "window_since": "2026-11-13",
   "watches": 20,
   "categories": [
     {
@@ -2275,7 +2275,7 @@
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-11",
       "spark": [
-        1,
+        0,
         0,
         0,
         0,
@@ -3752,10 +3752,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -5885,10 +5885,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -6009,10 +6009,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7043,10 +7043,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7149,10 +7149,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7249,10 +7249,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -8991,7 +8991,7 @@
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-11",
       "spark": [
-        1,
+        0,
         0,
         0,
         0,
@@ -11159,153 +11159,6 @@
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_514ef6e078a8",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
       "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
@@ -11362,7 +11215,21 @@
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
@@ -11383,35 +11250,7 @@
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
@@ -11439,6 +11278,34 @@
     },
     {
       "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
       "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
@@ -11460,170 +11327,114 @@
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:icarbonx.com",
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:pureglobal.cn",
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:publicnow.com",
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:insights.citeline.com",
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:madison.com",
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:guardanthealthamea.com",
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:moomoo.com",
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:finance.yahoo.com",
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:ir.labcorp.com",
+      "source_id": "discovery:weixinzs-mced:gh_514ef6e078a8",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:facebook.com",
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:news.qq.com",
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:zh.geneseeq.com",
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:agilent.com",
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:iyiou.com",
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:m.tkww.hk",
+      "source_id": "discovery:anysearch:sohu.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:m.biomart.cn",
+      "source_id": "discovery:anysearch:m.huxiu.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:scidb.cn",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:cyagen.cn",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:pmc.ncbi.nlm.nih.gov",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:galleri.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:cologuard.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:reuters.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:facebook.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "trusted:medtech-dive",
-      "stage": "content",
-      "error_code": "request_failed",
       "retry_count": 0
     },
     {
@@ -11635,14 +11446,21 @@
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:jksb.com.cn",
+      "source_id": "discovery:anysearch:news.bioon.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:familydoctor.cn",
+      "source_id": "discovery:anysearch:tikr.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:zaodx.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
@@ -11656,14 +11474,154 @@
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:iivd.net",
+      "source_id": "discovery:anysearch:phirda.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:yahoo.com",
+      "source_id": "discovery:anysearch:zh-cn.colorectalcancer.org",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:tw.stock.yahoo.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:pr-newswire:gene-solutions",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:pharmcube.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:chinagut.cn",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:pharmnews.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:iyiou.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:bydrug.pharmcube.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:vbdata.cn",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:api3.cls.cn",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:westfountain.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:wiki.antpedia.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "official:exact-sciences-abbott",
+      "stage": "content",
+      "error_code": "url_scheme_not_allowed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:news.gbimonthly.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:appeal-democrat.marketminute.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:businesswire.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:pharnexcloud.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:worldadvertisingreport.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:medtechspectrum.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:prnasia.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:wenxuan.news",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
@@ -11677,168 +11635,210 @@
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:bydrug.pharmcube.com",
+      "source_id": "discovery:anysearch:medicaldevice-network.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:bydrug.pharmcube.com",
+      "source_id": "discovery:anysearch:clinicaltrialsarena.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:m.ofweek.com",
+      "source_id": "discovery:anysearch:biopharmaapac.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:bydrug.pharmcube.com",
+      "source_id": "discovery:anysearch:news.pchome.com.tw",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:hj.yangzhou.gov.cn",
+      "source_id": "discovery:anysearch:contentplatform.info",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:m.36kr.com",
+      "source_id": "discovery:anysearch:vc.pedaily.cn",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:m.36kr.com",
+      "source_id": "discovery:anysearch:pharnexcloud.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:m.36kr.com",
+      "source_id": "discovery:anysearch:wiki.antpedia.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:guancha.cn",
+      "source_id": "discovery:anysearch:zh.geneseeq.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:hk.usmartglobal.com",
+      "source_id": "discovery:anysearch:wiki.antpedia.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:news.qq.com",
+      "source_id": "discovery:anysearch:m.znwulian.cn",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:finance.ifeng.com",
+      "source_id": "discovery:anysearch:zaodx.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:bydrug.pharmcube.com",
+      "source_id": "discovery:anysearch:news.pedaily.cn",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:health.baidu.com",
+      "source_id": "discovery:anysearch:thepaper.cn",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:news.ifeng.com",
+      "source_id": "discovery:anysearch:ineng.org",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:finance.ifeng.com",
+      "source_id": "discovery:anysearch:news.pedaily.cn",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
+      "source_id": "discovery:anysearch:fromgeek.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "source_id": "discovery:anysearch:chinatimes.net.cn",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "source_id": "discovery:anysearch:fromgeek.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_514ef6e078a8",
+      "source_id": "discovery:anysearch:zhitongcaijing.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "source_id": "discovery:anysearch:leiphone.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "source_id": "discovery:anysearch:wiki.antpedia.com",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
+      "source_id": "discovery:anysearch:kknews.cc",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "source_id": "discovery:anysearch:sx-dj.gov.cn",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:seqchina.cn",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:flyingspd.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:zaodx.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:hea.china.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:blockchain.news",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:news.pedaily.cn",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
@@ -11847,16 +11847,13 @@
   "views": {
     "daily_event_ids": [],
     "hot_event_ids": [
-      "evt_59b0e187-cb4b-4f3d-8b39-190912b5d964",
       "evt_f3cd3e27-0483-4a22-8515-3908241c5850",
       "evt_344cbdc3-69bc-4f77-a3e8-7cefb6363b72",
       "evt_e23fb661-fa49-4938-8c24-74d4b12d3eed",
       "evt_da887088-6f64-4dca-be74-052dbc2e807e",
       "evt_3cd352d1-0ece-4569-9209-750fc947685a",
       "evt_7300b1c3-2f60-48b6-8c18-f6e44f41803f",
-      "evt_9089a1b3-1dfd-4403-baa6-e9c5be20b0b9",
-      "evt_485fdebd-dd4a-4a47-aaf9-be6a53abe61c",
-      "evt_c5d2a53d-3eba-4089-920f-e8bde63e4dd0"
+      "evt_485fdebd-dd4a-4a47-aaf9-be6a53abe61c"
     ],
     "all_event_ids": [
       "evt_59b0e187-cb4b-4f3d-8b39-190912b5d964",
@@ -11928,15 +11925,15 @@
     ]
   },
   "metrics": {
-    "collected_hits": 289,
-    "canonical_duplicates": 1,
+    "collected_hits": 212,
+    "canonical_duplicates": 3,
     "first": 0,
     "update": 0,
     "duplicate": 0,
     "backfill": 0,
-    "pending": 287,
+    "pending": 208,
     "rejected": 0,
-    "failed": 39,
+    "failed": 41,
     "moa_escalations": 0,
     "model_calls": 0,
     "provider_configuration": {
@@ -11989,28 +11986,28 @@
         "reasoning": "low"
       }
     },
-    "acceptance_passed": true,
+    "acceptance_passed": false,
     "acceptance_fixture_sha256": "fa7f0b72dd7c539b774cd8df56c52c639da58a71af2e6002b39d27cc06b88f1e",
     "deferred": 0,
     "released": 0,
-    "collection_ms": 68104,
-    "enrichment_ms": 58889,
-    "processing_ms": 19786,
-    "total_ms": 146988,
+    "collection_ms": 64899,
+    "enrichment_ms": 36703,
+    "processing_ms": 212259,
+    "total_ms": 314177,
     "coverage_gaps": 1,
-    "candidate_total": 1373,
+    "candidate_total": 1384,
     "event_total": 298,
     "evidence_total": 546,
     "review_backlog": 0,
-    "stalled_candidates": 554,
-    "errors": 291,
+    "stalled_candidates": 614,
+    "errors": 215,
     "estimated_model_cost": null,
-    "gate_open": true
+    "gate_open": false
   },
   "release": {
-    "gate_open": true,
-    "reason": null,
-    "accepted_at": "2026-11-12T17:22:30.658Z",
+    "gate_open": false,
+    "reason": "acceptance_not_passed",
+    "accepted_at": "2026-12-14T09:58:46.744Z",
     "held": 0
   }
 }
