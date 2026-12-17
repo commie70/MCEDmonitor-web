@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T09:58:46.744Z",
+  "generated_at": "2026-12-17T02:22:43.102Z",
   "golden_fixture_sha256": "fa7f0b72dd7c539b774cd8df56c52c639da58a71af2e6002b39d27cc06b88f1e",
   "pipeline_sha256": "247ddb4c550f5768cec3eca0a9ad5ebdf4a491897eeab3e99ff1b94afb47110a",
-  "passed": false,
+  "passed": true,
   "provider_configuration": {
     "qwen": {
       "provider": "qwen",
@@ -58,20 +58,786 @@
     "passed": true
   },
   "provider_smoke": {
-    "qwen": false,
-    "deepseek": false,
-    "glm": false,
-    "kimi": false
+    "qwen": true,
+    "deepseek": true,
+    "glm": true,
+    "kimi": true
   },
   "semantic_matching": {
     "total": 30,
-    "true_positive": 0,
+    "true_positive": 15,
     "false_positive": 0,
     "false_negative": 0,
-    "true_negative": 0,
-    "precision": 0,
-    "recall": 0,
-    "predictions": []
+    "true_negative": 15,
+    "precision": 1,
+    "recall": 1,
+    "predictions": [
+      {
+        "id": "event-same-01",
+        "expected": "same_event",
+        "predicted": "same_event",
+        "selected_event_id": "golden_event-same-01",
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:22:45.861Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-01",
+              "uncertain": false,
+              "rationale": "候选证据与既有事件均指向 Guardant Health 发布 Shield MCD 测试在亚洲市场推出并与 Manulife 合作的同一新闻。标题核心内容完全一致，仅来源渠道不同（投资者关系页面 vs 财经新闻转载），且无新增关键事实（如具体日期、性能数据或监管结论）。",
+              "evidence_refs": [
+                "event-same-01-candidate",
+                "golden_event-same-01"
+              ]
+            }
+          },
+          {
+            "provider": "glm",
+            "model": "glm-5.3-flash",
+            "prompt_version": "event-match-review-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:22:48.294Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-01",
+              "uncertain": false,
+              "rationale": "同一公告标题一致，投资者关系页面为转载来源，无新增关键事实。",
+              "evidence_refs": [
+                "event-same-01-candidate",
+                "golden_event-same-01"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-same-02",
+        "expected": "same_event",
+        "predicted": "same_event",
+        "selected_event_id": "golden_event-same-02",
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:22:50.174Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-02",
+              "uncertain": false,
+              "rationale": "候选证据与既有事件均指向世和基因（Geneseeq）关于癌症检测血液测试在《Nature Medicine》发表这一同一核心事实。标题高度一致，仅URL来源不同（PRNewswire vs 公司官网），属于同一公告的不同渠道转载，无新增关键事实。",
+              "evidence_refs": [
+                "event-same-02-candidate",
+                "golden_event-same-02"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-same-03",
+        "expected": "same_event",
+        "predicted": "same_event",
+        "selected_event_id": "golden_event-same-03",
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:22:53.169Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-03",
+              "uncertain": false,
+              "rationale": "Both the new candidate (STAT news report) and the existing event (Exact Sciences press release) describe the same specific occurrence: the launch of the Cancerguard liquid biopsy cancer test by Exact Sciences. The titles are semantically identical regarding the core action ('launches Cancerguard'), and no new critical facts (such as updated performance data or regulatory changes distinct from the launch announcement itself) are present in the evidence snippet to warrant a 'material_update' classification.",
+              "evidence_refs": [
+                "event-same-03-candidate",
+                "golden_event-same-03"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-same-04",
+        "expected": "same_event",
+        "predicted": "same_event",
+        "selected_event_id": "golden_event-same-04",
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:22:55.001Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-04",
+              "uncertain": false,
+              "rationale": "候选证据与既有事件均指向同一标题的GRAIL NHS-Galleri试验结果公告，仅URL来源不同（PRNewswire vs GRAIL官网），无新增关键事实。",
+              "evidence_refs": [
+                "event-same-04-candidate",
+                "golden_event-same-04"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-same-05",
+        "expected": "same_event",
+        "predicted": "same_event",
+        "selected_event_id": "golden_event-same-05",
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:22:56.706Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-05",
+              "uncertain": false,
+              "rationale": "候选证据与既有事件指向同一公司（Epigenomics）、同一标题（关于重组以最小化成本）以及几乎相同的URL，且未包含任何新增的关键事实或更正信息。",
+              "evidence_refs": [
+                "event-same-05-candidate",
+                "golden_event-same-05"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-same-06",
+        "expected": "same_event",
+        "predicted": "same_event",
+        "selected_event_id": "golden_event-same-06",
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:22:59.769Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-06",
+              "uncertain": false,
+              "rationale": "候选证据与既有事件指向完全相同的URL和标题（仅后缀不同），描述的是同一份关于Guardant Health Shield获得FDA突破性设备认定的公告，无新增关键事实。",
+              "evidence_refs": [
+                "https://www.patientcareonline.com/view/guardant-health-s-shield-mutlicancer-detection-blood-test-granted-fda-breakthrough-device-designation"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-same-07",
+        "expected": "same_event",
+        "predicted": "same_event",
+        "selected_event_id": "golden_event-same-07",
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:01.845Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-07",
+              "uncertain": false,
+              "rationale": "候选证据与既有事件均报道了同一核心事实：Gene Solutions 的 SPOT-MAS 多癌种筛查测试获得美国 FDA 突破性设备认定。两者标题高度一致，仅发布平台不同（Asia News Network vs rutlandherald.com），属于同一公告或新闻稿的不同转载/改写，且未包含新增的关键事实（如具体日期、性能数据等）。",
+              "evidence_refs": [
+                "event-same-07-candidate",
+                "golden_event-same-07"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-same-08",
+        "expected": "same_event",
+        "predicted": "same_event",
+        "selected_event_id": "golden_event-same-08",
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:03.511Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-08",
+              "uncertain": false,
+              "rationale": "候选证据与既有事件指向完全相同的URL和标题，描述的是同一份关于Mirxes获得中国胃癌血液检测批准的SCMP报道，无新增关键事实。",
+              "evidence_refs": [
+                "https://www.scmp.com/business/article/3328316/mirxes-wins-chinas-approval-launch-groundbreaking-blood-test-gastric-cancer"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-same-09",
+        "expected": "same_event",
+        "predicted": "same_event",
+        "selected_event_id": "golden_event-same-09",
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:05.314Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-09",
+              "uncertain": false,
+              "rationale": "Both evidence and candidate event describe the same specific regulatory milestone: Freenome's lung cancer blood test receiving FDA Breakthrough Device status. The titles are semantically equivalent ('Receives FDA Breakthrough Device Status' vs 'Grants Breakthrough Device Designation'), referring to the same single occurrence without new key facts.",
+              "evidence_refs": [
+                "event-same-09-candidate",
+                "golden_event-same-09"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-same-10",
+        "expected": "same_event",
+        "predicted": "same_event",
+        "selected_event_id": "golden_event-same-10",
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:07.001Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-10",
+              "uncertain": false,
+              "rationale": "候选证据与既有事件在标题、URL、公司及事实字段上完全一致，属于同一份公告的重复记录，无新增关键事实。",
+              "evidence_refs": [
+                "event-same-10-candidate",
+                "golden_event-same-10"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-same-11",
+        "expected": "same_event",
+        "predicted": "same_event",
+        "selected_event_id": "golden_event-same-11",
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:09.595Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-11",
+              "uncertain": false,
+              "rationale": "候选证据与既有事件拥有完全相同的标题（'AACR | 臻和科技发布多癌种早筛研究数据'）和公司名（'臻和科技'）。URL指向同一来源网站（iivd.net），仅参数略有不同，表明是同一篇报道或公告的不同链接形式。没有发现新增的关键事实、性能数字或监管结论变化，因此判定为同一次发生。",
+              "evidence_refs": [
+                "event-same-11-candidate",
+                "golden_event-same-11"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-same-12",
+        "expected": "same_event",
+        "predicted": "same_event",
+        "selected_event_id": "golden_event-same-12",
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:11.112Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-12",
+              "uncertain": false,
+              "rationale": "候选证据与既有事件拥有完全相同的标题、URL、公司和事实字段，确认为同一份公告的重复记录。",
+              "evidence_refs": [
+                "event-same-12-candidate",
+                "golden_event-same-12"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-same-13",
+        "expected": "same_event",
+        "predicted": "same_event",
+        "selected_event_id": "golden_event-same-13",
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:14.072Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-13",
+              "uncertain": false,
+              "rationale": "候选证据与既有事件均指向同一份《基于液体活检技术的多癌种联合筛查专家共识（2025版）》的发布或报道。两者公司相同（吉因加），标题核心内容一致，且URL中的日期标识（20250807 vs 2025-08-07）表明是同一时间点的不同媒体转载，未包含新增的关键事实（如具体的性能数据、监管结论变更等）。",
+              "evidence_refs": [
+                "event-same-13-candidate",
+                "golden_event-same-13"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-same-14",
+        "expected": "same_event",
+        "predicted": "same_event",
+        "selected_event_id": "golden_event-same-14",
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:16.271Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-14",
+              "uncertain": false,
+              "rationale": "候选证据与既有事件指向同一URL（仅末尾斜杠差异），标题内容一致，均描述FDA授予Geneseeq多癌种早筛解决方案突破性设备认定这一单一事实，无新增关键信息。",
+              "evidence_refs": [
+                "https://na.geneseeq.com/fda-grants-breakthrough-designation-for-geneseeqs-multi-cancer-early-detection-solution/",
+                "https://na.geneseeq.com/fda-grants-breakthrough-designation-for-geneseeqs-multi-cancer-early-detection-solution"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-same-15",
+        "expected": "same_event",
+        "predicted": "same_event",
+        "selected_event_id": "golden_event-same-15",
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:18.398Z",
+            "result": {
+              "relation": "same_event",
+              "event_id": "golden_event-same-15",
+              "uncertain": false,
+              "rationale": "候选证据与既有事件在标题、URL、公司及事实内容上完全一致，属于同一份公告的重复记录，无新增关键事实。",
+              "evidence_refs": [
+                "event-same-15-candidate",
+                "golden_event-same-15"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-different-01",
+        "expected": "different_event",
+        "predicted": "different_event",
+        "selected_event_id": null,
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:20.133Z",
+            "result": {
+              "relation": "different_event",
+              "event_id": null,
+              "uncertain": false,
+              "rationale": "候选事件涉及纽约州批准（NY State Approval），而既有事件涉及产品发布（launches lung cancer blood test）。这是同一公司不同性质的监管/商业里程碑，属于不同的事件。",
+              "evidence_refs": [
+                "event-different-01-candidate",
+                "golden_event-different-01"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-different-02",
+        "expected": "different_event",
+        "predicted": "different_event",
+        "selected_event_id": null,
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:21.703Z",
+            "result": {
+              "relation": "different_event",
+              "event_id": null,
+              "uncertain": false,
+              "rationale": "候选事件涉及FDA批准，而既有事件涉及公司重组以降低成本。两者属于同一公司的不同业务里程碑/公告，关键事实完全不同，因此判定为不同事件。",
+              "evidence_refs": [
+                "event-different-02-candidate",
+                "golden_event-different-02"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-different-03",
+        "expected": "different_event",
+        "predicted": "different_event",
+        "selected_event_id": null,
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:23.537Z",
+            "result": {
+              "relation": "different_event",
+              "event_id": null,
+              "uncertain": false,
+              "rationale": "候选证据描述的是 Exact Sciences 的遗留癌症诊断数据遭受网络攻击，而既有事件是 Exact Sciences 推出 Cancerguard 产品。两者涉及完全不同的业务活动（安全事件 vs. 产品发布），属于不同事件。",
+              "evidence_refs": [
+                "event-different-03-candidate",
+                "golden_event-different-03"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-different-04",
+        "expected": "different_event",
+        "predicted": "different_event",
+        "selected_event_id": null,
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:26.056Z",
+            "result": {
+              "relation": "different_event",
+              "event_id": null,
+              "uncertain": false,
+              "rationale": "候选事件涉及结直肠癌（CRC）血液筛查测试的FDA批准及Abbott的商业化，而既有事件涉及肺癌血液筛查的突破性设备认定。两者针对不同的癌症适应症和不同的监管里程碑，属于不同事件。",
+              "evidence_refs": [
+                "event-different-04-candidate",
+                "golden_event-different-04"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-different-05",
+        "expected": "different_event",
+        "predicted": "different_event",
+        "selected_event_id": null,
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:27.840Z",
+            "result": {
+              "relation": "different_event",
+              "event_id": null,
+              "uncertain": false,
+              "rationale": "候选事件是关于GRAIL公司2026年第二季度的财务业绩报告，而既有事件是关于NHS-Galleri试验在2026年ASCO年会上的临床结果披露。两者属于同一公司的不同性质事件（财务 vs 临床/监管），因此判定为不同事件。",
+              "evidence_refs": [
+                "event-different-05-candidate",
+                "golden_event-different-05"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-different-06",
+        "expected": "different_event",
+        "predicted": "different_event",
+        "selected_event_id": null,
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:29.642Z",
+            "result": {
+              "relation": "different_event",
+              "event_id": null,
+              "uncertain": false,
+              "rationale": "候选证据报道的是Gene Solutions的SPOT-MAS测试获得美国FDA突破性设备认定这一具体监管里程碑事件，而既有事件是该公司关于SPOT-MAS ctDNA筛查的产品介绍页面。根据规则，产品介绍页与具体的监管里程碑属于不同事件。",
+              "evidence_refs": [
+                "event-different-06-candidate",
+                "golden_event-different-06"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-different-07",
+        "expected": "different_event",
+        "predicted": "different_event",
+        "selected_event_id": null,
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:31.692Z",
+            "result": {
+              "relation": "different_event",
+              "event_id": null,
+              "uncertain": false,
+              "rationale": "证据标题显示为“CMS Grants Medicare Coverage for ColoSense”（CMS授予Medicare覆盖），而候选事件标题显示为“Geneoscopy's ColoSense® Test Included as a Preferred Option in the American Cancer Society Colorectal Cancer Screening Guidelines Update”（ACS指南更新）。这是两个不同的机构（CMS vs ACS）做出的不同决定/里程碑，属于不同事件。",
+              "evidence_refs": [
+                "event-different-07-candidate",
+                "golden_event-different-07"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-different-08",
+        "expected": "different_event",
+        "predicted": "different_event",
+        "selected_event_id": null,
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:33.647Z",
+            "result": {
+              "relation": "different_event",
+              "event_id": null,
+              "uncertain": false,
+              "rationale": "The new candidate refers to Guardant Health's Shield test receiving FDA Breakthrough Device Designation, while the existing event refers to the launch of the same test in Asian markets with a Manulife partnership. These are distinct milestones (regulatory designation vs. market launch/partnership) occurring at different times and involving different key facts.",
+              "evidence_refs": [
+                "event-different-08-candidate",
+                "golden_event-different-08"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-different-09",
+        "expected": "different_event",
+        "predicted": "different_event",
+        "selected_event_id": null,
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:36.036Z",
+            "result": {
+              "relation": "different_event",
+              "event_id": null,
+              "uncertain": false,
+              "rationale": "候选证据标题为“FDA Grants Breakthrough Device Designation”（FDA授予突破性设备认定），而既有事件标题为“Geneseeq's Breakthrough Cancer Detection Blood Test Published in ...”（血液检测论文发表）。监管认定与学术论文发表属于不同的关键事实里程碑，因此判定为不同事件。",
+              "evidence_refs": [
+                "event-different-09-candidate",
+                "golden_event-different-09"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-different-10",
+        "expected": "different_event",
+        "predicted": "different_event",
+        "selected_event_id": null,
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:38.286Z",
+            "result": {
+              "relation": "different_event",
+              "event_id": null,
+              "uncertain": false,
+              "rationale": "候选事件报道华大基因粪便多靶点基因甲基化检测项目获得ISO 15189认可，而既有事件是关于‘华常康®’产品的宣传或介绍。两者涉及不同的具体事实（监管/质量认证 vs 产品推广），属于不同事件。",
+              "evidence_refs": [
+                "event-different-10-candidate",
+                "golden_event-different-10"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-different-11",
+        "expected": "different_event",
+        "predicted": "different_event",
+        "selected_event_id": null,
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:40.268Z",
+            "result": {
+              "relation": "different_event",
+              "event_id": null,
+              "uncertain": false,
+              "rationale": "候选证据描述的是吉因加产品“吉早安™”的上市公告，而既有事件是关于“基于液体活检技术的多癌种联合筛查专家共识（2025版）”的发布。两者属于同一公司不同性质的独立事件（产品商业化 vs 行业/学术共识），因此判定为 different_event。",
+              "evidence_refs": [
+                "event-different-11-candidate",
+                "golden_event-different-11"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-different-12",
+        "expected": "different_event",
+        "predicted": "different_event",
+        "selected_event_id": null,
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:41.925Z",
+            "result": {
+              "relation": "different_event",
+              "event_id": null,
+              "uncertain": false,
+              "rationale": "候选事件描述的是具体产品（UriFind）获批上市这一监管里程碑，而既有事件是公司简介或背景综述。根据规则，产品介绍页、公司简介与具体监管里程碑属于不同事件。",
+              "evidence_refs": [
+                "event-different-12-candidate",
+                "golden_event-different-12"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-different-13",
+        "expected": "different_event",
+        "predicted": "different_event",
+        "selected_event_id": null,
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:44.532Z",
+            "result": {
+              "relation": "different_event",
+              "event_id": null,
+              "uncertain": false,
+              "rationale": "证据标题为“创新医疗器械特别审查申请审查结果公示（2026年第13号）”，涉及中国监管机构的特别审查程序；既有事件标题为“燃石医学OverC™多癌种早检试剂盒荣获欧盟CE资质”，涉及欧盟CE认证。两者属于不同地区、不同性质的监管里程碑，且无证据表明存在事实更新或同一事件的转载关系，因此判定为不同事件。",
+              "evidence_refs": [
+                "event-different-13-candidate",
+                "golden_event-different-13"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-different-14",
+        "expected": "different_event",
+        "predicted": "different_event",
+        "selected_event_id": null,
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:46.757Z",
+            "result": {
+              "relation": "different_event",
+              "event_id": null,
+              "uncertain": false,
+              "rationale": "证据标题显示为在《Nat Commun》（Nature Communications）期刊发表的研究，而候选事件标题显示为在AACR（美国癌症研究协会）会议发布的数据。这是两个不同的披露渠道和场合（期刊论文 vs 学术会议），属于不同的事件。",
+              "evidence_refs": [
+                "event-different-14-candidate",
+                "golden_event-different-14"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "event-different-15",
+        "expected": "different_event",
+        "predicted": "different_event",
+        "selected_event_id": null,
+        "analyses": [
+          {
+            "provider": "qwen",
+            "model": "qwen3.8-flash",
+            "prompt_version": "event-match-v2",
+            "schema_version": "monitor_event_match-v1",
+            "generated_at": "2026-12-17T02:23:49.587Z",
+            "result": {
+              "relation": "different_event",
+              "event_id": null,
+              "uncertain": false,
+              "rationale": "候选证据标题为 'The genesis of GASTROClear'，通常指代产品介绍、技术起源或背景综述；既有事件标题为 'Mirxes wins China's approval...'，指代具体的监管批准里程碑。根据规则，产品介绍页/背景综述与具体监管里程碑属于不同事件。",
+              "evidence_refs": [
+                "event-different-15-candidate",
+                "golden_event-different-15"
+              ]
+            }
+          }
+        ]
+      }
+    ]
   },
   "thresholds": {
     "deterministic_suite": true,
@@ -79,8 +845,5 @@
     "semantic_recall_min": 0.95,
     "all_provider_smokes": true
   },
-  "error": {
-    "name": "AggregateError",
-    "error_code": "etimedout"
-  }
+  "error": null
 }

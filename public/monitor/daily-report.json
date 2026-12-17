@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T09:58:47.794Z",
-  "window_since": "2026-11-13",
+  "generated_at": "2026-12-17T02:24:07.290Z",
+  "window_since": "2026-11-16",
   "watches": 20,
   "categories": [
     {
@@ -22,7 +22,7 @@
     {
       "key": "market",
       "label": "市场动态",
-      "count": 0
+      "count": 1
     }
   ],
   "items": [
@@ -879,6 +879,29 @@
       "note": "",
       "snippet": "",
       "content": "# Geneseeq Showcases Cutting-Edge Liquid Biopsy Research Across Multiple Cancer Types at ASCO 2025\n\nMay 21, 2025\n\n\\|In [Homepage](https://na.geneseeq.com/category/homepage/ \"View all posts in Homepage\"), [Banner News](https://na.geneseeq.com/category/banner-news/ \"View all posts in Banner News\")\n\n\\|By [GENESEEQ](https://na.geneseeq.com/author/sue/)\n\n\\[Toronto, May 21, 2025\\] – Geneseeq Technology Inc., shared today that 12 research studies have been accepted for presentation at the American Society of Clinical Oncology (ASCO) 2025 Annual Meeting, underscoring the company’s continued innovation in cell-free DNA (cfDNA)–based early detection, diagnosis, and minimal residual disease (MRD) monitoring.\n\nThe studies span multiple tumor types—including pancreatic, biliary, renal, gastric, lung, ovarian, and esophageal cancers—and collectively demonstrate the power of Geneseeq’s multi-omics platform, integrating whole-genome sequencing, fragmentomics, and AI-driven modeling for non-invasive cancer detection. In addition, SCENT-2 trial study, which was selected for oral presentation (Abstract #7006), evaluated the combination of sintilimab and chidamide followed by P-GemOx in treatment-naïve ENKTL patients using Geneseeq Hemasalus™ panel.\n\nAll studies were conducted in collaboration with leading cancer centers and reflect Geneseeq’s mission to transform oncology through integrated genomics and AI-powered innovation.\n\nFeatured Presentations at ASCO 2025:\n\n|     |     |     |\n| --- | --- | --- |\n| Abstract ID | Type | Title |\n| 7006 | Oral | [Sintilimab (anti-PD-1 antibody) combined with chidamide (an oral subtype-selective HDACi) followed by P-GemOx regimen in patients with treatment-naïve extranodal natural killer/T cell lymphoma (TN-ENKTL): A multicenter, open-label, single-arm, phase II study (SCENT-2 trial).](https://meetings.asco.org/abstracts-presentations/246010) |\n| 3044 | Poster | [Impact of stereotactic ablative radiotherapy (SABR) on detection of ctDNA in patients with early-stage lung cancer: Interim findings from the prospective SABR-DETECT trial.](https://meetings.asco.org/abstracts-presentations/244181) |\n| 3047 | Poster | [Accurate differentiation of malignant and benign gastric lesions using cell-free DNA biomarkers.](https://meetings.asco.org/abstracts-presentations/253551) |\n| 4131 | Poster | [Integration of cfDNA fragmentomics for early biliary tract cancer detection.](https://meetings.asco.org/abstracts-presentations/249642) |\n| 4191 | Poster | [Development and prospective validation of a novel cfDNA-based diagnostic model for the early detection of pancreatic cancer.](https://meetings.asco.org/abstracts-presentations/253485) |\n| 4534 | Poster | [Early detection of renal cell carcinoma: A novel cfDNA fragmentomics-based liquid biopsy assay.](https://meetings.asco.org/abstracts-presentations/248745) |\n| 8559 | Poster | [Predictive Value of Circulating Tumor DNA Detection for Long-term Survival in Patients with Advanced Lung Cancer Undergoing Chemoimmunotherapy](https://meetings.asco.org/abstracts-presentations/251788) |\n| 5548 | Poster | [Concordance of circulating tumor DNA and tissue genomic profiling in ovarian cancer: influencing factors and clinical significance.](https://meetings.asco.org/abstracts-presentations/243961) |\n| e16287 | Online | [A fragmentomic tumor score algorithm for enhanced minimal residual disease detection and prognostic prediction in bile duct cancer.](https://meetings.asco.org/abstracts-presentations/250805) |\n| e15063 | Online | [Can lymph node next-generation sequencing assist in better predicting the prognosis of lung adenocarcinoma](https://meetings.asco.org/abstracts-presentations/250520) |\n| e20046 | Online | [Distinct margin mutation dissemination patterns in EGFR L858R-mutated lung cancers](https://meetings.asco.org/abstracts-presentations/249259) |\n| e15064 | Online | [Comparative genomic analysis of tumor tissue and surgical margin distances in esophageal squamous cell carcinoma.](https://meetings.asco.org/abstracts-presentations/250523) |\n\n**About Geneseeq:**\n\nGeneseeq Technology Inc. (Geneseeq) is a research-driven leader in precision oncology, utilizing cutting-edge next-generation sequencing (NGS) technologies to advance cancer care. The company provides comprehensive genomic profiling solutions for all tumor types, including pan-cancer and cancer-specific panels, alongside cutting-edge tools for minimal residual disease (MRD) monitoring and multi-cancer early detection (MCED). Geneseeq has reached key regulatory milestones to date, including CE-IVD certification for its solid tumor and hematologic cancer panels, and FDA Breakthrough Device Designation for its MCED test, CanScan®. The company has also received approval from the National Medical Products Administration (NMPA) for GeneseeqPrime™, designed for tumor mutational burden (TMB) detection in lung cancer.\n\n[ASCO2025](https://na.geneseeq.com/tag/asco2025/) [Biomarker](https://na.geneseeq.com/tag/biomarker/) [Cancer Research](https://na.geneseeq.com/tag/cancer-research/) [early cancer detection](https://na.geneseeq.com/tag/early-cancer-detection/) [MRD](https://na.geneseeq.com/tag/mrd/) [NGS](https://na.geneseeq.com/tag/ngs/) [Precision Oncology](https://na.geneseeq.com/tag/precision-oncology/)\n\n* * *\n\n× [![FDA Cleared IVD kit](https://na.geneseeq.com/wp-content/uploads/2026/03/202603112-FDA-cleared-IVD-kit.svg)](https://na.geneseeq.com/geneseeqprime-ngs-tumor-profiling-assay-ffpe/)",
+      "content_status": "fetched"
+    },
+    {
+      "id": "evd_9e7d55d3da1cf6ee853c3cfd",
+      "legacy_ids": [],
+      "event_id": "evt_847d3a9c-909b-4ce2-9b23-78344eb92fb9",
+      "company": "GRAIL",
+      "product": "Galleri",
+      "category": "market",
+      "event_type": "corporate",
+      "channel": "official:grail",
+      "title": "GRAIL Launches Underwritten Offering of Common Stock and Pre-Funded Warrants",
+      "source": "GRAIL",
+      "editorial_owner": "GRAIL",
+      "source_type": "official",
+      "date": "2026-12-16",
+      "occurred_at": "2026-12-16T00:00:00.000Z",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "discovered_at": "2026-12-17T02:24:07.290Z",
+      "url": "https://grail.com/press-releases/grail-launches-underwritten-offering-of-common-stock-and-pre-funded-warrants/",
+      "note": "",
+      "snippet": "",
+      "content": "GRAIL Launches Underwritten Offering of Common Stock and Pre-Funded Warrants - GRAIL FDA approves Galleri® multi-cancer detection test Read the press release › Skip to content Investor Relations Careers Galleri.com Search for: Search Search Galleri Test The Galleri Test The Science Multi-Cancer Detection Precision Oncology The Stories Clinical Expertise Clinical Studies Clinical Evidence News + Media News Center Media Resources Subscribe to Newsletter About Our Story Leadership Team Partnering Overview Biopharma Partnerships Grants External Sponsored Research Working at GRAIL Get in Touch Investor Relations Careers Galleri.com Galleri Test The Galleri Test The Science Multi-Cancer Detection Precision Oncology The Stories Clinical Expertise Clinical Studies Clinical Evidence News + Media News Center Media Resources Subscribe to Newsletter About Our Story Leadership Team Partnering Overview Biopharma Partnerships Grants External Sponsored Research Working at GRAIL Get in Touch Investor Relations Careers Galleri.com GRAIL Launches Underwritten Offering of Common Stock and Pre-Funded Warrants By Meredith Hemler / December 16, 2026 GRAIL Launches Underwritten Offering of Common Stock and Pre-Funded Warrants December 16, 2026 SUNNYVALE, Calif. – Dec. 16, 2026 — GRAIL, Inc. (Nasdaq: GRAL), a healthcare company whose mission is to detect cancer early when it can be cured, announced today the commencement of an underwritten public offering of $300&nbsp;million of its shares of common stock and, in lieu of common stock to certain investors, pre-funded warrants to purchase shares of its common stock. All of the shares of common stock and pre-funded warrants in this offering are being sold by GRAIL. In addition, GRAIL expects to grant the underwriters a 30-day option to purchase up to an additional $45&nbsp;million of its shares of common stock. The offering is subject to market and other conditions, and there can be no assurance as to whether or when the offering may be completed or as to the actual size or terms of the offering. Morgan Stanley, J.P. Morgan, TD Securities and Goldman Sachs &amp; Co. LLC are acting as joint lead book-running managers for the proposed offering. A registration statement on Form S-3 relating to the securities to be sold in the proposed offering was filed with the U.S. Securities and Exchange Commission (the “SEC”) on November 13, 2025 and became automatically effective upon filing. This offering will be made only by means of a prospectus. A copy of the preliminary prospectus supplement and the accompanying prospectus relating to this offering, when available, may be obtained for free by visiting EDGAR on the SEC’s website at www.sec.gov. Alternatively, a copy of the preliminary prospectus supplement and the accompanying prospectus relating to this offering, when available, may be obtained from Morgan Stanley &amp; Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, New York 10014; or from J.P. Morgan Securities LLC, c/o Broadridge Financial Solutions, 1155 Long Island Avenue, Edgewood, NY 11717, or by email at [email&#160;protected] and [email&#160;protected] ; or from TD Securities (USA) LLC, Attention: Broadridge Financial Solutions, 1155 Long Island Avenue, Edgewood, NY 11717 or by email at [email&#160;protected] ; or from Goldman Sachs &amp; Co. LLC at Goldman Sachs &amp; Co. LLC, Prospectus Department, 200 West Street, New York, New York 10282, telephone: 1-866-471-2526, facsimile: 212-902-9316 or by email at [email&#160;protected] . This press release shall not constitute an offer to sell or a solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction. About GRAIL GRAIL is a healthcare company whose mission is to detect cancer early, when it can be cured. GRAIL is focused on alleviating the global burden of cancer by using the power of next-generation sequencing, population-scale clinical studies, and state-of-the-art machine learning, software, and automation to detect and identify multiple cancer types, including at early stages. GRAIL’s targeted methylation-based platform can support the continuum of care for screening and precision oncology. GRAIL is headquartered in Sunnyvale, Calif. with locations in Washington, D.C., North Carolina, and the United Kingdom. Forward-Looking Statements This press release contains “forward-looking statements” within the meaning of the “safe harbor” provisions of the Private Securities Litigation Reform Act of 1995, including statements regarding the completion, timing and size of the proposed offering and the intended use of proceeds. You can identify forward-looking statements by the fact that they do not relate strictly to historical or current facts. These statements may include words such as “anticipate”, “estimate”, “expect”, “project”, “plan”, “intend”, “believe”, “may”, “will”, “would”, “could”, “should”, “potential”, “can have”, “likely” and other words and terms of similar meaning. Forward-looking statements represent GRAIL’s current expectations regarding future events and are subject to known and unknown risks and uncertainties that could cause actual results to differ materially from those implied by the forward-looking statements. Among those risks and uncertainties are market conditions, including the trading price and volatility of GRAIL’s common stock, GRAIL’s ability to complete the offering on the anticipated terms or at all, risks relating to GRAIL’s business and, if the offering is priced, risks related to the satisfaction of closing conditions in the underwriting agreement related to the offering. GRAIL may not consummate the proposed offering described in this press release and, if the proposed offering is consummated, cannot provide any assurances regarding the final terms of the offering or the use of proceeds therefrom. For a further description of the risks and uncertainties relating to GRAIL’s business in general, see the preliminary prospectus supplement related to the proposed public offering and GRAIL’s current and future reports filed with the SEC, including its Annual Report on Form 10-K for the year ended December 31, 2025, filed with the SEC on March 12, 2026, and its subsequent Quarterly Reports on Form 10-Q. The forward-looking statements included in this press release speak only as of the date of this press release, and GRAIL does not undertake to update the statements included in this press release for subsequent developments, except as may be required by law. Corporate Communications Kristen Davis Trish Rowland [email&#160;protected] Investor Relations Alex Dobbin Alexis Tosti [email&#160;protected] Share Next Press Release &rarr; Privacy Notices Terms of Service ADA Accessibility Statement California Notice at Collection Quality and Regulatory UK Modern Slavery Statement Your California Privacy Choices Cookie Notice and Choices Non-Solicitation Statement Purchase Terms Social Media Community Guidelines Subscribe to Our Newsletter 833-694-2553 Get in Touch © 2026 GRAIL, Inc. All rights reserved. Galleri is a registered trademark of GRAIL, Inc. The information on this site is intended for audiences in the United States only. TOP",
       "content_status": "fetched"
     },
     {
@@ -3749,10 +3772,10 @@
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-17",
       "spark": [
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -4823,6 +4846,114 @@
       "stale_month": null
     },
     {
+      "id": "evt_847d3a9c-909b-4ce2-9b23-78344eb92fb9",
+      "legacy_ids": [],
+      "company": "GRAIL",
+      "product": "Galleri",
+      "title": "GRAIL Launches Underwritten Offering of Common Stock and Pre-Funded Warrants",
+      "event_type": "corporate",
+      "publication_state": "first",
+      "level": "L2",
+      "evidence_confidence": "high",
+      "score_breakdown": {
+        "relevance": 30,
+        "impact": 30,
+        "actionability": 10,
+        "total": 70,
+        "level": "L2",
+        "rationales": {
+          "relevance": "事件主体为 GRAIL 及其受监测产品 Galleri（MCED），直接涉及 MCED 竞品。",
+          "impact": "3 亿美元股票增发（含最高 4500 万美元超额配售权）是 GRAIL 融资层面的实质动作，反映其资金需求与商业化投入节奏，值得纳入竞品档案，但非临床/监管里程碑。",
+          "actionability": "需持续跟踪融资完成情况、最终条款及资金用途，以更新竞品财务状态对照；暂不需立即响应。"
+        }
+      },
+      "review_status": "not_required",
+      "occurred_at": "2026-12-16T00:00:00.000Z",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "discovered_at": "2026-12-17T02:24:07.290Z",
+      "heat": 70,
+      "score": 70,
+      "badges": [
+        "新"
+      ],
+      "sources_count": 1,
+      "evidence_summary": [
+        {
+          "id": "evd_9e7d55d3da1cf6ee853c3cfd",
+          "editorial_owner": "GRAIL",
+          "source_id": "official:grail",
+          "tier": "authoritative",
+          "url": "https://grail.com/press-releases/grail-launches-underwritten-offering-of-common-stock-and-pre-funded-warrants/"
+        }
+      ],
+      "categories": [
+        "market"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "spark": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "items": [
+        {
+          "id": "evd_9e7d55d3da1cf6ee853c3cfd",
+          "legacy_ids": [],
+          "event_id": "evt_847d3a9c-909b-4ce2-9b23-78344eb92fb9",
+          "company": "GRAIL",
+          "product": "Galleri",
+          "category": "market",
+          "event_type": "corporate",
+          "channel": "official:grail",
+          "title": "GRAIL Launches Underwritten Offering of Common Stock and Pre-Funded Warrants",
+          "source": "GRAIL",
+          "editorial_owner": "GRAIL",
+          "source_type": "official",
+          "date": "2026-12-16",
+          "occurred_at": "2026-12-16T00:00:00.000Z",
+          "published_at": "2026-12-16T00:00:00.000Z",
+          "discovered_at": "2026-12-17T02:24:07.290Z",
+          "url": "https://grail.com/press-releases/grail-launches-underwritten-offering-of-common-stock-and-pre-funded-warrants/",
+          "note": "",
+          "snippet": "",
+          "content": "GRAIL Launches Underwritten Offering of Common Stock and Pre-Funded Warrants - GRAIL FDA approves Galleri® multi-cancer detection test Read the press release › Skip to content Investor Relations Careers Galleri.com Search for: Search Search Galleri Test The Galleri Test The Science Multi-Cancer Detection Precision Oncology The Stories Clinical Expertise Clinical Studies Clinical Evidence News + Media News Center Media Resources Subscribe to Newsletter About Our Story Leadership Team Partnering Overview Biopharma Partnerships Grants External Sponsored Research Working at GRAIL Get in Touch Investor Relations Careers Galleri.com Galleri Test The Galleri Test The Science Multi-Cancer Detection Precision Oncology The Stories Clinical Expertise Clinical Studies Clinical Evidence News + Media News Center Media Resources Subscribe to Newsletter About Our Story Leadership Team Partnering Overview Biopharma Partnerships Grants External Sponsored Research Working at GRAIL Get in Touch Investor Relations Careers Galleri.com GRAIL Launches Underwritten Offering of Common Stock and Pre-Funded Warrants By Meredith Hemler / December 16, 2026 GRAIL Launches Underwritten Offering of Common Stock and Pre-Funded Warrants December 16, 2026 SUNNYVALE, Calif. – Dec. 16, 2026 — GRAIL, Inc. (Nasdaq: GRAL), a healthcare company whose mission is to detect cancer early when it can be cured, announced today the commencement of an underwritten public offering of $300&nbsp;million of its shares of common stock and, in lieu of common stock to certain investors, pre-funded warrants to purchase shares of its common stock. All of the shares of common stock and pre-funded warrants in this offering are being sold by GRAIL. In addition, GRAIL expects to grant the underwriters a 30-day option to purchase up to an additional $45&nbsp;million of its shares of common stock. The offering is subject to market and other conditions, and there can be no assurance as to whether or when the offering may be completed or as to the actual size or terms of the offering. Morgan Stanley, J.P. Morgan, TD Securities and Goldman Sachs &amp; Co. LLC are acting as joint lead book-running managers for the proposed offering. A registration statement on Form S-3 relating to the securities to be sold in the proposed offering was filed with the U.S. Securities and Exchange Commission (the “SEC”) on November 13, 2025 and became automatically effective upon filing. This offering will be made only by means of a prospectus. A copy of the preliminary prospectus supplement and the accompanying prospectus relating to this offering, when available, may be obtained for free by visiting EDGAR on the SEC’s website at www.sec.gov. Alternatively, a copy of the preliminary prospectus supplement and the accompanying prospectus relating to this offering, when available, may be obtained from Morgan Stanley &amp; Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, New York 10014; or from J.P. Morgan Securities LLC, c/o Broadridge Financial Solutions, 1155 Long Island Avenue, Edgewood, NY 11717, or by email at [email&#160;protected] and [email&#160;protected] ; or from TD Securities (USA) LLC, Attention: Broadridge Financial Solutions, 1155 Long Island Avenue, Edgewood, NY 11717 or by email at [email&#160;protected] ; or from Goldman Sachs &amp; Co. LLC at Goldman Sachs &amp; Co. LLC, Prospectus Department, 200 West Street, New York, New York 10282, telephone: 1-866-471-2526, facsimile: 212-902-9316 or by email at [email&#160;protected] . This press release shall not constitute an offer to sell or a solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction. About GRAIL GRAIL is a healthcare company whose mission is to detect cancer early, when it can be cured. GRAIL is focused on alleviating the global burden of cancer by using the power of next-generation sequencing, population-scale clinical studies, and state-of-the-art machine learning, software, and automation to detect and identify multiple cancer types, including at early stages. GRAIL’s targeted methylation-based platform can support the continuum of care for screening and precision oncology. GRAIL is headquartered in Sunnyvale, Calif. with locations in Washington, D.C., North Carolina, and the United Kingdom. Forward-Looking Statements This press release contains “forward-looking statements” within the meaning of the “safe harbor” provisions of the Private Securities Litigation Reform Act of 1995, including statements regarding the completion, timing and size of the proposed offering and the intended use of proceeds. You can identify forward-looking statements by the fact that they do not relate strictly to historical or current facts. These statements may include words such as “anticipate”, “estimate”, “expect”, “project”, “plan”, “intend”, “believe”, “may”, “will”, “would”, “could”, “should”, “potential”, “can have”, “likely” and other words and terms of similar meaning. Forward-looking statements represent GRAIL’s current expectations regarding future events and are subject to known and unknown risks and uncertainties that could cause actual results to differ materially from those implied by the forward-looking statements. Among those risks and uncertainties are market conditions, including the trading price and volatility of GRAIL’s common stock, GRAIL’s ability to complete the offering on the anticipated terms or at all, risks relating to GRAIL’s business and, if the offering is priced, risks related to the satisfaction of closing conditions in the underwriting agreement related to the offering. GRAIL may not consummate the proposed offering described in this press release and, if the proposed offering is consummated, cannot provide any assurances regarding the final terms of the offering or the use of proceeds therefrom. For a further description of the risks and uncertainties relating to GRAIL’s business in general, see the preliminary prospectus supplement related to the proposed public offering and GRAIL’s current and future reports filed with the SEC, including its Annual Report on Form 10-K for the year ended December 31, 2025, filed with the SEC on March 12, 2026, and its subsequent Quarterly Reports on Form 10-Q. The forward-looking statements included in this press release speak only as of the date of this press release, and GRAIL does not undertake to update the statements included in this press release for subsequent developments, except as may be required by law. Corporate Communications Kristen Davis Trish Rowland [email&#160;protected] Investor Relations Alex Dobbin Alexis Tosti [email&#160;protected] Share Next Press Release &rarr; Privacy Notices Terms of Service ADA Accessibility Statement California Notice at Collection Quality and Regulatory UK Modern Slavery Statement Your California Privacy Choices Cookie Notice and Choices Non-Solicitation Statement Purchase Terms Social Media Community Guidelines Subscribe to Our Newsletter 833-694-2553 Get in Touch © 2026 GRAIL, Inc. All rights reserved. Galleri is a registered trademark of GRAIL, Inc. The information on this site is intended for audiences in the United States only. TOP",
+          "content_status": "fetched"
+        }
+      ],
+      "summary": "GRAIL于2026年12月16日启动3亿美元普通股及预融资认股权证承销公开发行，另授予承销商4500万美元超额配售权。",
+      "reason": "GRAIL大额融资可能加速Galleri多癌种早筛商业化进程，加剧市场竞争格局变化。",
+      "stale_month": null
+    },
+    {
       "id": "evt_32dee425-da19-4e17-b909-58a97192fd05",
       "legacy_ids": [],
       "company": "Mirxes",
@@ -5882,10 +6013,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -6006,10 +6137,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7002,7 +7133,7 @@
       "review_status": "not_required",
       "occurred_at": null,
       "published_at": "2026-12-03T00:00:00.000Z",
-      "discovered_at": "2026-12-05T03:38:15.057Z",
+      "discovered_at": "2026-12-17T02:24:07.290Z",
       "heat": 55,
       "score": 55,
       "badges": [
@@ -7040,10 +7171,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7146,10 +7277,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7246,10 +7377,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -10208,7 +10339,29 @@
       "stale_month": null
     }
   ],
-  "digest": null,
+  "digest": {
+    "markdown": "总览：今日已核验事件仅1项，集中于GRAIL围绕Galleri的资本市场动作，未涉及临床、监管或产品性能更新。[evt_847d3a9c-909b-4ce2-9b23-78344eb92fb9]\n\n要点：\n- GRAIL于2026-12-16启动3亿美元普通股及预融资认股权证承销公开发行。[evd_9e7d55d3da1cf6ee853c3cfd]\n- 发行另授予承销商最高4500万美元超额配售权，规模存在上浮空间。[evd_9e7d55d3da1cf6ee853c3cfd]\n- 事件归属corporate，主体为GRAIL及受监测MCED产品Galleri，直接纳入竞品跟踪。[evt_847d3a9c-909b-4ce2-9b23-78344eb92fb9]\n- 评分70/L2：相关性与影响均较高，但可行动性偏低，定性为非临床/监管里程碑的实质融资动作。[evt_847d3a9c-909b-4ce2-9b23-78344eb92fb9]\n\n趋势判断：若发行完成，Galleri商业化投入节奏可能加快并加剧MCED竞争，但当前只需跟踪最终条款、资金用途与完成状态，暂不建议立即响应。",
+    "model": "kimi-k3",
+    "generated_at": "2026-12-17T02:55:15.236Z",
+    "evidence_refs": [
+      "evt_847d3a9c-909b-4ce2-9b23-78344eb92fb9",
+      "evd_9e7d55d3da1cf6ee853c3cfd"
+    ],
+    "analysis": {
+      "provider": "kimi",
+      "model": "kimi-k3",
+      "prompt_version": "digest-zh-v1",
+      "schema_version": "monitor_digest-v1",
+      "generated_at": "2026-12-17T02:55:15.236Z",
+      "result": {
+        "evidence_refs": [
+          "evt_847d3a9c-909b-4ce2-9b23-78344eb92fb9",
+          "evd_9e7d55d3da1cf6ee853c3cfd"
+        ],
+        "markdown": "总览：今日已核验事件仅1项，集中于GRAIL围绕Galleri的资本市场动作，未涉及临床、监管或产品性能更新。[evt_847d3a9c-909b-4ce2-9b23-78344eb92fb9]\n\n要点：\n- GRAIL于2026-12-16启动3亿美元普通股及预融资认股权证承销公开发行。[evd_9e7d55d3da1cf6ee853c3cfd]\n- 发行另授予承销商最高4500万美元超额配售权，规模存在上浮空间。[evd_9e7d55d3da1cf6ee853c3cfd]\n- 事件归属corporate，主体为GRAIL及受监测MCED产品Galleri，直接纳入竞品跟踪。[evt_847d3a9c-909b-4ce2-9b23-78344eb92fb9]\n- 评分70/L2：相关性与影响均较高，但可行动性偏低，定性为非临床/监管里程碑的实质融资动作。[evt_847d3a9c-909b-4ce2-9b23-78344eb92fb9]\n\n趋势判断：若发行完成，Galleri商业化投入节奏可能加快并加剧MCED竞争，但当前只需跟踪最终条款、资金用途与完成状态，暂不建议立即响应。"
+      }
+    }
+  },
   "manual_tasks": [
     {
       "company": "GRAIL",
@@ -11145,6 +11298,13 @@
   "errors": [
     {
       "candidate_id": null,
+      "source_id": "official:e4b896e5928ce59f",
+      "stage": "collection",
+      "error_code": "request_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
       "source_id": "official:e6b39be7949fe5ad",
       "stage": "coverage",
       "error_code": "request_failed",
@@ -11155,391 +11315,6 @@
       "source_id": "official:e6b39be7949fe5ad",
       "stage": "collection",
       "error_code": "request_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_514ef6e078a8",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_514ef6e078a8",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_514ef6e078a8",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:weixinzs-mced:gh_757596492666",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:sohu.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:m.huxiu.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:iivd.net",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:news.bioon.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:tikr.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:zaodx.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:hk.investing.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:phirda.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:zh-cn.colorectalcancer.org",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:tw.stock.yahoo.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:pr-newswire:gene-solutions",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:pharmcube.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:chinagut.cn",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:pharmnews.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:iyiou.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:bydrug.pharmcube.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:vbdata.cn",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
@@ -11842,12 +11617,393 @@
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:prnasia.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:prnasia.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:api3.cls.cn",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:biospace.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:henan.china.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:news.pedaily.cn",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:sz.ifeng.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "pubmed:grail",
+      "stage": "content",
+      "error_code": "url_scheme_not_allowed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "pubmed:grail",
+      "stage": "content",
+      "error_code": "request_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "pubmed:e5928ce7919ee59f",
+      "stage": "content",
+      "error_code": "request_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_514ef6e078a8",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_514ef6e078a8",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_514ef6e078a8",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_514ef6e078a8",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_95e48d6f2116",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_514ef6e078a8",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_f9c6851f9a3d",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:weixinzs-mced:gh_757596492666",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
     }
   ],
   "views": {
-    "daily_event_ids": [],
+    "daily_event_ids": [
+      "evt_847d3a9c-909b-4ce2-9b23-78344eb92fb9"
+    ],
     "hot_event_ids": [
       "evt_f3cd3e27-0483-4a22-8515-3908241c5850",
+      "evt_847d3a9c-909b-4ce2-9b23-78344eb92fb9",
       "evt_344cbdc3-69bc-4f77-a3e8-7cefb6363b72",
       "evt_e23fb661-fa49-4938-8c24-74d4b12d3eed",
       "evt_da887088-6f64-4dca-be74-052dbc2e807e",
@@ -11875,6 +12031,7 @@
       "evt_6d764d52-e71b-4032-a3b2-25e6d700f4f2",
       "evt_66dd980d-cf1c-4796-9f7b-c28f0bc4f46d",
       "evt_807a8a12-df53-476a-bf37-b271666563f6",
+      "evt_847d3a9c-909b-4ce2-9b23-78344eb92fb9",
       "evt_32dee425-da19-4e17-b909-58a97192fd05",
       "evt_bbeab362-5708-4377-97d1-ba410f5c6ac1",
       "evt_70cbffde-0d8c-48e3-aec6-1c2acf77b5dd",
@@ -11925,17 +12082,17 @@
     ]
   },
   "metrics": {
-    "collected_hits": 212,
-    "canonical_duplicates": 3,
-    "first": 0,
+    "collected_hits": 176,
+    "canonical_duplicates": 4,
+    "first": 3,
     "update": 0,
-    "duplicate": 0,
+    "duplicate": 1,
     "backfill": 0,
-    "pending": 208,
-    "rejected": 0,
-    "failed": 41,
-    "moa_escalations": 0,
-    "model_calls": 0,
+    "pending": 163,
+    "rejected": 5,
+    "failed": 1,
+    "moa_escalations": 142,
+    "model_calls": 319,
     "provider_configuration": {
       "qwen": {
         "provider": "qwen",
@@ -11986,28 +12143,28 @@
         "reasoning": "low"
       }
     },
-    "acceptance_passed": false,
+    "acceptance_passed": true,
     "acceptance_fixture_sha256": "fa7f0b72dd7c539b774cd8df56c52c639da58a71af2e6002b39d27cc06b88f1e",
     "deferred": 0,
-    "released": 0,
-    "collection_ms": 64899,
-    "enrichment_ms": 36703,
-    "processing_ms": 212259,
-    "total_ms": 314177,
+    "released": 1,
+    "collection_ms": 61198,
+    "enrichment_ms": 36188,
+    "processing_ms": 1759431,
+    "total_ms": 1867946,
     "coverage_gaps": 1,
-    "candidate_total": 1384,
-    "event_total": 298,
-    "evidence_total": 546,
+    "candidate_total": 1406,
+    "event_total": 301,
+    "evidence_total": 551,
     "review_backlog": 0,
-    "stalled_candidates": 614,
-    "errors": 215,
+    "stalled_candidates": 659,
+    "errors": 134,
     "estimated_model_cost": null,
-    "gate_open": false
+    "gate_open": true
   },
   "release": {
-    "gate_open": false,
-    "reason": "acceptance_not_passed",
-    "accepted_at": "2026-12-14T09:58:46.744Z",
+    "gate_open": true,
+    "reason": null,
+    "accepted_at": "2026-12-17T02:22:43.102Z",
     "held": 0
   }
 }
