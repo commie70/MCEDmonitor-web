@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T02:19:51.802Z",
-  "window_since": "2026-11-25",
+  "generated_at": "2026-12-29T04:12:57.665Z",
+  "window_since": "2026-11-28",
   "watches": 20,
   "categories": [
     {
@@ -4909,10 +4909,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -6001,10 +6001,10 @@
       "spark": [
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7171,10 +7171,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7269,10 +7269,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7375,10 +7375,10 @@
       "spark": [
         0,
         0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -11276,7 +11276,7 @@
   "errors": [
     {
       "candidate_id": null,
-      "source_id": "official:mirxes",
+      "source_id": "official:geneoscopy",
       "stage": "collection",
       "error_code": "request_failed",
       "retry_count": 0
@@ -11286,13 +11286,6 @@
       "source_id": "discovery:weixinzs-mced",
       "stage": "collection",
       "error_code": "request_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:cn.lavfund.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
     },
     {
@@ -11689,21 +11682,21 @@
     },
     {
       "candidate_id": null,
-      "source_id": "discovery:anysearch:donews.com",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
-      "source_id": "discovery:anysearch:news.pedaily.cn",
-      "stage": "content",
-      "error_code": "discovery_content_fetch_failed",
-      "retry_count": 0
-    },
-    {
-      "candidate_id": null,
       "source_id": "discovery:anysearch:zaodx.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:threads.com",
+      "stage": "content",
+      "error_code": "discovery_content_fetch_failed",
+      "retry_count": 0
+    },
+    {
+      "candidate_id": null,
+      "source_id": "discovery:anysearch:mpathology.org",
       "stage": "content",
       "error_code": "discovery_content_fetch_failed",
       "retry_count": 0
@@ -11789,17 +11782,17 @@
     ]
   },
   "metrics": {
-    "collected_hits": 190,
-    "canonical_duplicates": 6,
-    "first": 1,
-    "update": 1,
-    "duplicate": 0,
+    "collected_hits": 109,
+    "canonical_duplicates": 4,
+    "first": 0,
+    "update": 0,
+    "duplicate": 1,
     "backfill": 0,
-    "pending": 158,
-    "rejected": 24,
+    "pending": 99,
+    "rejected": 5,
     "failed": 0,
-    "moa_escalations": 353,
-    "model_calls": 828,
+    "moa_escalations": 145,
+    "model_calls": 334,
     "provider_configuration": {
       "qwen": {
         "provider": "qwen",
@@ -11853,18 +11846,18 @@
     "acceptance_passed": true,
     "acceptance_fixture_sha256": "fa7f0b72dd7c539b774cd8df56c52c639da58a71af2e6002b39d27cc06b88f1e",
     "deferred": 0,
-    "released": 1,
-    "collection_ms": 66391,
-    "enrichment_ms": 863547,
-    "processing_ms": 4312180,
-    "total_ms": 5242369,
+    "released": 0,
+    "collection_ms": 93838,
+    "enrichment_ms": 406397,
+    "processing_ms": 1837963,
+    "total_ms": 2338523,
     "coverage_gaps": 0,
-    "candidate_total": 1563,
+    "candidate_total": 1589,
     "event_total": 302,
-    "evidence_total": 649,
+    "evidence_total": 670,
     "review_backlog": 0,
     "stalled_candidates": 745,
-    "errors": 62,
+    "errors": 61,
     "estimated_model_cost": null,
     "gate_open": true
   },
